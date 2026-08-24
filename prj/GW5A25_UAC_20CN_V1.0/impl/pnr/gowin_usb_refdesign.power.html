@@ -1,0 +1,532 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//ENhttp://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<title>Power Analysis Report</title>
+<style type="text/css">
+body { font-family: Verdana, Arial, sans-serif; font-size: 12px; }
+div#main_wrapper { width: 100%; }
+div#content { margin-left: 350px; margin-right: 30px; }
+div#catalog_wrapper {position: fixed; top: 30px; width: 350px; float: left; }
+div#catalog ul { list-style-type: none; }
+div#catalog li { text-align: left; list-style-type:circle; color: #0084ff; margin-top: 3px; margin-bottom: 3px; }
+div#catalog a { display:inline-block; text-decoration: none; color: #0084ff; font-weight: bold; padding: 3px; }
+div#catalog a:visited { color: #0084ff; }
+div#catalog a:hover { color: #fff; background: #0084ff; }
+hr { margin-top: 30px; margin-bottom: 30px; }
+h1, h3 { text-align: center; }
+h1 {margin-top: 50px; }
+table, th, td {white-space:pre;  border: 1px solid #aaa; }
+table { border-collapse:collapse; margin-top: 10px; margin-bottom: 20px; width: 100%; }
+th, td { padding: 5px 5px 5px 5px; }
+th { color: #fff; font-weight: bold; background-color: #0084ff; }
+table.summary_table td.label { width: 24%; min-width: 200px; background-color: #dee8f4; }
+table.thermal_table td.label { width: 24%; min-width: 200px; background-color: #dee8f4; }
+table.Configure_table td.label { width: 24%; min-width: 200px; background-color: #dee8f4; }
+table.detail_table th.label {  min-width: 8%; width: 8%; }
+</style>
+</head>
+<body>
+<div id="main_wrapper">
+<div id="catalog_wrapper">
+<div id="catalog">
+<ul>
+<li><a href="#Message" style=" font-size: 16px;">Power Messages</a>
+<ul>
+<li><a href="#Configure_Info" style=" font-size: 14px;">Configure Information</a></li>
+</ul>
+</li>
+<li><a href="#Summary" style=" font-size: 16px;">Power Summary</a>
+<ul>
+<li><a href="#Power_Info" style=" font-size: 14px;">Power Information</a></li>
+<li><a href="#Thermal_Info" style=" font-size: 14px;">Thermal Information</a></li>
+<li><a href="#Supply_Summary" style=" font-size: 14px;">Supply Information</a></li>
+</ul>
+</li>
+<li><a href="#Detail" style=" font-size: 16px;">Power Details</a>
+<ul>
+<li><a href="#By_Block_Type" style=" font-size: 14px;">Power By Block Type</a></li>
+<li><a href="#By_Hierarchy" style=" font-size: 14px;">Power By Hierarchy</a></li>
+<li><a href="#By_Clock_Domain" style=" font-size: 14px;">Power By Clock Domain</a></li>
+</ul>
+</li>
+</ul>
+</div><!-- catalog -->
+</div><!-- catalog_wrapper -->
+<div id="content">
+<h1><a name="Message">Power Messages</a></h1>
+<table class="summary_table">
+<tr>
+<td class="label">Report Title</td>
+<td>Power Analysis Report</td>
+</tr>
+<tr>
+<td class="label">Design File</td>
+<td>E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\gwsynthesis\gowin_usb_refdesign.vg</td>
+</tr>
+<tr>
+<td class="label">Physical Constraints File</td>
+<td>E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\constrs\gowin_usb_refdesign.cst</td>
+</tr>
+<tr>
+<td class="label">Timing Constraints File</td>
+<td>E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\constrs\gowin_usb_refdesign.sdc</td>
+</tr>
+<tr>
+<td class="label">Tool Version</td>
+<td>V1.9.12.03 (64-bit)</td>
+</tr>
+<tr>
+<td class="label">Part Number</td>
+<td>GW5A-LV25UG324C2/I1</td>
+</tr>
+<tr>
+<td class="label">Device</td>
+<td>GW5A-25</td>
+</tr>
+<tr>
+<td class="label">Device Version</td>
+<td>A</td>
+</tr>
+<tr>
+<td class="label">Created Time</td>
+<td>Mon Aug 24 09:18:58 2026
+</td>
+</tr>
+<tr>
+<td class="label">Legal Announcement</td>
+<td>Copyright (C)2014-2026 Gowin Semiconductor Corporation. All rights reserved.</td>
+</tr>
+</table>
+<h2><a name="Configure_Info">Configure Information:</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label">Grade</td>
+<td>Commercial</td>
+</tr>
+<tr>
+<td class="label">Process</td>
+<td>Typical</td>
+</tr>
+<tr>
+<td class="label">Ambient Temperature</td>
+<td>25.000
+</tr>
+<tr>
+<td class="label">Use Custom Theta JA</td>
+<td>false</td>
+</tr>
+<tr>
+<td class="label">Heat Sink</td>
+<td>None</td>
+</tr>
+<tr>
+<td class="label">Air Flow</td>
+<td>LFM_0</td>
+</tr>
+<tr>
+<td class="label">Use Custom Theta SA</td>
+<td>false</td>
+</tr>
+<tr>
+<td class="label">Board Thermal Model</td>
+<td>None</td>
+</tr>
+<tr>
+<td class="label">Use Custom Theta JB</td>
+<td>false</td>
+</tr>
+<tr>
+<td class="label">Related Vcd File</td>
+<td></td>
+</tr>
+<tr>
+<td class="label">Related Saif File</td>
+<td></td>
+</tr>
+<tr>
+<td class="label">Filter Glitches</td>
+<td>false</td>
+</tr>
+<tr>
+<td class="label">Default IO Toggle Rate</td>
+<td>0.125</td>
+</tr>
+<tr>
+<td class="label">Default Remain Toggle Rate</td>
+<td>0.125</td>
+</tr>
+</table>
+<h1><a name="Summary">Power Summary</a></h1>
+<h2><a name="Power_Info">Power Information:</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label">Total Power (mW)</td>
+<td>296.058</td>
+</tr>
+<tr>
+<td class="label">Quiescent Power (mW)</td>
+<td>53.539</td>
+</tr>
+<tr>
+<td class="label">Dynamic Power (mW)</td>
+<td>242.519</td>
+</tr>
+</table>
+<h2><a name="Thermal_Info">Thermal Information:</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label">Junction Temperature</td>
+<td>33.112</td>
+</tr>
+<tr>
+<td class="label">Theta JA</td>
+<td>27.400</td>
+</tr>
+<tr>
+<td class="label">Max Allowed Ambient Temperature</td>
+<td>76.888</td>
+</tr>
+</table>
+<h2><a name="Supply_Summary">Supply Information:</a></h2>
+<table class="summary_table">
+<tr>
+<th class="label">Voltage Source</th>
+<th class="label">Voltage</th>
+<th class="label">Dynamic Current(mA)</th>
+<th class="label">Quiescent Current(mA)</th>
+<th class="label">Power(mW)</th>
+</tr>
+<tr>
+<td>VCC</td>
+<td>0.900</td>
+<td>264.888</td>
+<td>30.002</td>
+<td>265.401</td>
+</tr>
+<tr>
+<td>VCCX</td>
+<td>3.300</td>
+<td>0.624</td>
+<td>3.000</td>
+<td>11.960</td>
+</tr>
+<tr>
+<td>VCCIO33</td>
+<td>3.300</td>
+<td>0.624</td>
+<td>1.042</td>
+<td>5.497</td>
+</tr>
+<tr>
+<td>VCCLDO</td>
+<td>3.300</td>
+<td>0.000</td>
+<td>4.000</td>
+<td>13.200</td>
+</tr>
+</table>
+<h1><a name="Detail">Power Details</a></h1>
+<h2><a name="By_Block_Type">Power By Block Type:</a></h2>
+<table class="detail_table">
+<tr>
+<th class="label">Block Type</th>
+<th class="label">Total Power(mW)</th>
+<th class="label">Static Power(mW)</th>
+<th class="label">Average Toggle Rate(millions of transitions/sec)</th>
+</tr>
+<tr>
+<td>Logic</td>
+<td>3.586</td>
+<td>NA</td>
+<td>9.003</td>
+</tr>
+<tr>
+<td>IO</td>
+<td>9.148
+<td>4.461
+<td>32.727
+</tr>
+<tr>
+<td>BSRAM</td>
+<td>184.343
+<td>NA</td>
+<td>NA</td>
+</tr>
+<tr>
+<td>PLL</td>
+<td>49.903
+<td>NA</td>
+<td>NA</td>
+</tr>
+</table>
+<h2><a name="By_Hierarchy">Power By Hierarchy:</a></h2>
+<table class="detail_table">
+<tr>
+<th class="label">Hierarchy Entity</th>
+<th class="label">Total Power(mW)</th>
+<th class="label">Block Dynamic Power(mW)</th>
+</tr>
+<tr>
+<td>Top</td>
+<td>237.831</td>
+<td>237.831(237.738)</td>
+<tr>
+<td>Top/audio_rx_pcm2usb_inst/</td>
+<td>0.470</td>
+<td>0.470(0.000)</td>
+<tr>
+<td>Top/iis_pll0/</td>
+<td>9.979</td>
+<td>9.979(9.979)</td>
+<tr>
+<td>Top/iis_pll0/u_pll/</td>
+<td>9.709</td>
+<td>9.709(0.000)</td>
+<tr>
+<td>Top/iis_pll0/u_pll_init/</td>
+<td>0.270</td>
+<td>0.270(0.000)</td>
+<tr>
+<td>Top/iis_pll1/</td>
+<td>9.754</td>
+<td>9.754(9.754)</td>
+<tr>
+<td>Top/iis_pll1/u_pll/</td>
+<td>9.485</td>
+<td>9.485(0.000)</td>
+<tr>
+<td>Top/iis_pll1/u_pll_init/</td>
+<td>0.269</td>
+<td>0.269(0.000)</td>
+<tr>
+<td>Top/pll0/</td>
+<td>15.149</td>
+<td>15.149(15.149)</td>
+<tr>
+<td>Top/pll0/u_pll/</td>
+<td>14.586</td>
+<td>14.586(0.000)</td>
+<tr>
+<td>Top/pll0/u_pll_init/</td>
+<td>0.563</td>
+<td>0.563(0.000)</td>
+<tr>
+<td>Top/pll1/</td>
+<td>16.393</td>
+<td>16.393(16.393)</td>
+<tr>
+<td>Top/pll1/u_pll/</td>
+<td>16.123</td>
+<td>16.123(0.000)</td>
+<tr>
+<td>Top/pll1/u_pll_init/</td>
+<td>0.270</td>
+<td>0.270(0.000)</td>
+<tr>
+<td>Top/speaker_CLK_GEN_inst/</td>
+<td>0.015</td>
+<td>0.015(0.013)</td>
+<tr>
+<td>Top/speaker_CLK_GEN_inst/iis_gen_inst/</td>
+<td>0.013</td>
+<td>0.013(0.000)</td>
+<tr>
+<td>Top/speaker_feedback_inst1/</td>
+<td>0.114</td>
+<td>0.114(0.000)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/</td>
+<td>9.603</td>
+<td>9.603(9.603)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/</td>
+<td>9.603</td>
+<td>9.603(9.603)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/</td>
+<td>9.603</td>
+<td>9.603(9.597)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/</td>
+<td>9.558</td>
+<td>9.558(9.558)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/</td>
+<td>9.558</td>
+<td>9.558(9.557)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_rx_phy/</td>
+<td>4.855</td>
+<td>4.855(4.755)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_rx_phy/u_cdr_serdes_x8_dx/</td>
+<td>4.755</td>
+<td>4.755(4.700)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_rx_phy/u_cdr_serdes_x8_dx/DRU_500M_Top/</td>
+<td>0.049</td>
+<td>0.049(0.049)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_rx_phy/u_cdr_serdes_x8_dx/DRU_500M_Top/u_dru_500m_logic/</td>
+<td>0.049</td>
+<td>0.049(0.000)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_rx_phy/u_cdr_serdes_x8_dx/fifo_rx/</td>
+<td>4.652</td>
+<td>4.652(4.652)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_rx_phy/u_cdr_serdes_x8_dx/fifo_rx/fifo_4to8_sub_inst/</td>
+<td>4.652</td>
+<td>4.652(0.000)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_tx_phy/</td>
+<td>4.694</td>
+<td>4.694(4.644)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_tx_phy/u_fifo_8to4/</td>
+<td>4.644</td>
+<td>4.644(4.644)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/i_tx_phy/u_fifo_8to4/fifo_8to4_sub_inst/</td>
+<td>4.644</td>
+<td>4.644(0.000)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/u_oser_rst/</td>
+<td>0.008</td>
+<td>0.008(0.000)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb_fs_phy/</td>
+<td>0.039</td>
+<td>0.039(0.039)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb_fs_phy/u_usb_phy_rt/</td>
+<td>0.039</td>
+<td>0.039(0.000)</td>
+<tr>
+<td>Top/u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb_fs_phy/u_usb_transceiver/</td>
+<td>0.001</td>
+<td>0.001(0.000)</td>
+<tr>
+<td>Top/u_usb_desc/</td>
+<td>0.101</td>
+<td>0.101(0.000)</td>
+<tr>
+<td>Top/u_usb_device_controller_top/</td>
+<td>0.522</td>
+<td>0.522(0.522)</td>
+<tr>
+<td>Top/u_usb_device_controller_top/u_usb_device_controller/</td>
+<td>0.522</td>
+<td>0.522(0.522)</td>
+<tr>
+<td>Top/u_usb_device_controller_top/u_usb_device_controller/u_usb_device_controller_utmi/</td>
+<td>0.522</td>
+<td>0.522(0.328)</td>
+<tr>
+<td>Top/u_usb_device_controller_top/u_usb_device_controller/u_usb_device_controller_utmi/test_packet_inst/</td>
+<td>0.021</td>
+<td>0.021(0.000)</td>
+<tr>
+<td>Top/u_usb_device_controller_top/u_usb_device_controller/u_usb_device_controller_utmi/u_usb_init/</td>
+<td>0.084</td>
+<td>0.084(0.000)</td>
+<tr>
+<td>Top/u_usb_device_controller_top/u_usb_device_controller/u_usb_device_controller_utmi/u_usb_packet/</td>
+<td>0.057</td>
+<td>0.057(0.000)</td>
+<tr>
+<td>Top/u_usb_device_controller_top/u_usb_device_controller/u_usb_device_controller_utmi/usb_control_inst/</td>
+<td>0.112</td>
+<td>0.112(0.000)</td>
+<tr>
+<td>Top/u_usb_device_controller_top/u_usb_device_controller/u_usb_device_controller_utmi/usb_transact_inst/</td>
+<td>0.054</td>
+<td>0.054(0.000)</td>
+<tr>
+<td>Top/u_usb_ep_top/</td>
+<td>18.562</td>
+<td>18.562(18.561)</td>
+<tr>
+<td>Top/u_usb_ep_top/gen_ep_logic[1].gen_uac_out.u_uac_out_buf/</td>
+<td>6.184</td>
+<td>6.184(6.180)</td>
+<tr>
+<td>Top/u_usb_ep_top/gen_ep_logic[1].gen_uac_out.u_uac_out_buf/clk_cross_fifo/</td>
+<td>0.158</td>
+<td>0.158(0.000)</td>
+<tr>
+<td>Top/u_usb_ep_top/gen_ep_logic[1].gen_uac_out.u_uac_out_buf/sync_rx_pkt_fifo/</td>
+<td>6.022</td>
+<td>6.022(0.000)</td>
+<tr>
+<td>Top/u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/</td>
+<td>12.377</td>
+<td>12.377(12.266)</td>
+<tr>
+<td>Top/u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/clk_cross_fifo/</td>
+<td>0.239</td>
+<td>0.239(0.000)</td>
+<tr>
+<td>Top/u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/sync_tx_pkt_fifo/</td>
+<td>12.026</td>
+<td>12.026(0.000)</td>
+<tr>
+<td>Top/uac_ctrl_inst/</td>
+<td>0.088</td>
+<td>0.088(0.000)</td>
+<tr>
+<td>Top/usb2pcm_inst1/</td>
+<td>156.988</td>
+<td>156.988(156.099)</td>
+<tr>
+<td>Top/usb2pcm_inst1/fifo_main/</td>
+<td>156.099</td>
+<td>156.099(0.000)</td>
+</table>
+<h2><a name="By_Clock_Domain">Power By Clock Domain:</a></h2>
+<table class="detail_table">
+<tr>
+<th class="label">Clock Domain</th>
+<th class="label">Clock Frequency(Mhz)</th>
+<th class="label">Total Dynamic Power(mW)</th>
+</tr>
+<tr>
+<td>CLK_IN</td>
+<td>50.000</td>
+<td>15.149</td>
+</tr>
+<tr>
+<td>pll0/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+<td>24.000</td>
+<td>26.641</td>
+</tr>
+<tr>
+<td>clk60</td>
+<td>59.999</td>
+<td>81.873</td>
+</tr>
+<tr>
+<td>NO CLOCK DOMAIN</td>
+<td>0.000</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td>clk120</td>
+<td>120.005</td>
+<td>6.301</td>
+</tr>
+<tr>
+<td>fclk</td>
+<td>98.299</td>
+<td>98.284</td>
+</tr>
+<tr>
+<td>xmclk</td>
+<td>49.152</td>
+<td>9.582</td>
+</tr>
+</table>
+</div><!-- content -->
+</div><!-- main_wrapper -->
+</body>
+</html>

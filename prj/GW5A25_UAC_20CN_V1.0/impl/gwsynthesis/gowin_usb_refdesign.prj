@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW5A-25A" package="UBGA324" speed="2" partNumber="GW5A-LV25UG324C2/I1"/>
+    <FileList>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\audio_define.vh" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\audio_pkg.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\dfu_pkg.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_dcs\gowin_dcs.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_fclk\gowin_pll_fclk.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_fclk\gowin_pll_fclk_mod.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_gen24\gowin_pll_gen24.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_gen24\gowin_pll_gen24_mod.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_iis\gowin_pll_iis.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_iis\gowin_pll_iis_mod.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_usb\gowin_pll_usb.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_usb\gowin_pll_usb_mod.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\pll_init.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb2_0_softphy\usb2_0_softphy.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb_device_controller\usb_device_controller.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\spi_flash_controller\spi_flash_controller.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\spi_flash_controller\spi_phy.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\IIS_CLK_GEN.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\async_fifo.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_rx_iis2pcm.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_rx_pcm2usb.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_tx_pcm2iis.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_tx_usb2pcm.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\speaker_feedback.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_audio_descriptor.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\clk_cross_fifo.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_rx_pkt_fifo.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_tx_pkt_fifo.v" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_in_buf.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_out_buf.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ep_top.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ram_in_mem.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ram_out_mem.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_in_buf.sv" type="verilog"/>
+        <File path="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_out_buf.sv" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="dsp_style" value="auto"/>
+        <Option type="enable_dsrm" value="0"/>
+        <Option type="global_freq" value="100.000"/>
+        <Option type="include_path" value="E:/example2026/2.working/260814.1_GW5A25_UAC_20CN_OUT+IN_packetsize/src/include"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="map_option" value="1"/>
+        <Option type="max_fanout" value="1000"/>
+        <Option type="netlist_hierarchy" value="1"/>
+        <Option type="opt_goal" value="auto"/>
+        <Option type="output_file" value="E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\gwsynthesis\gowin_usb_refdesign.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="1"/>
+        <Option type="ram_style" value="auto"/>
+        <Option type="rom_style" value="auto"/>
+        <Option type="shift_reg" value="auto"/>
+        <Option type="top_module" value="Top"/>
+        <Option type="vcc" value="0.9"/>
+        <Option type="verilog_language" value="sysv-2017"/>
+        <Option type="vhdl_language" value="vhdl-2008"/>
+    </OptionList>
+</Project>

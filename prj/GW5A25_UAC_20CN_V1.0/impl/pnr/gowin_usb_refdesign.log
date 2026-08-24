@@ -1,0 +1,29 @@
+Reading netlist file: "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\gwsynthesis\gowin_usb_refdesign.vg"
+Parsing netlist file "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\gwsynthesis\gowin_usb_refdesign.vg" completed
+Processing netlist completed
+Reading constraint file: "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\constrs\gowin_usb_refdesign.cst"
+Physical Constraint parsed completed
+Running placement......
+[10%] Placement Phase 0 completed
+[20%] Placement Phase 1 completed
+[30%] Placement Phase 2 completed
+[50%] Placement Phase 3 completed
+Running routing......
+[60%] Routing Phase 0 completed
+[70%] Routing Phase 1 completed
+[80%] Routing Phase 2 completed
+[90%] Routing Phase 3 completed
+Running timing analysis......
+[95%] Timing analysis completed
+Placement and routing completed
+Bitstream generation in progress......
+Bitstream generation completed
+Running power analysis......
+[100%] Power analysis completed
+Generate file "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\pnr\gowin_usb_refdesign.power.html" completed
+Generate file "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\pnr\gowin_usb_refdesign.pin.html" completed
+Generate file "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\pnr\gowin_usb_refdesign.rpt.html" completed
+Generate file "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\pnr\gowin_usb_refdesign.rpt.txt" completed
+Generate file "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\pnr\gowin_usb_refdesign.tr.html" completed
+Mon Aug 24 09:18:58 2026
+

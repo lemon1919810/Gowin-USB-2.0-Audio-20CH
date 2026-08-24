@@ -1,0 +1,6920 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<title>synthesis Report</title>
+<style type="text/css">
+body { font-family: Verdana, Arial, sans-serif; font-size: 12px; }
+div#main_wrapper{ width: 100%; }
+div#content { margin-left: 350px; margin-right: 30px; }
+div#catalog_wrapper {position: fixed; top: 30px; width: 350px; float: left; }
+div#catalog ul { list-style-type: none; }
+div#catalog li { text-align: left; list-style-type:circle; color: #0084ff; margin-top: 3px; margin-bottom: 3px; }
+div#catalog a { display:inline-block; text-decoration: none; color: #0084ff; font-weight: bold; padding: 3px; }
+div#catalog a:visited { color: #0084ff; }
+div#catalog a:hover { color: #fff; background: #0084ff; }
+hr { margin-top: 30px; margin-bottom: 30px; }
+h1, h3 { text-align: center; }
+h1 {margin-top: 50px; }
+table, th, td { border: 1px solid #aaa; }
+table { border-collapse:collapse; margin-top: 10px; margin-bottom: 20px; width: 100%; }
+th, td { padding: 5px 5px 5px 5px; }
+th { color: #fff; font-weight: bold; background-color: #0084ff; }
+table.summary_table td.label { width: 24%; min-width: 200px; background-color: #dee8f4; }
+table.detail_table td.label { min-width: 100px; width: 8%;}
+</style>
+</head>
+<body>
+<div id="main_wrapper">
+<div id="catalog_wrapper">
+<div id="catalog">
+<ul>
+<li><a href="#about" style=" font-size: 16px;">Synthesis Messages</a></li>
+<li><a href="#summary" style=" font-size: 16px;">Synthesis Details</a></li>
+<li><a href="#resource" style=" font-size: 16px;">Resource</a>
+<ul>
+<li><a href="#usage" style=" font-size: 14px;">Resource Usage Summary</a></li>
+<li><a href="#utilization" style=" font-size: 14px;">Resource Utilization Summary</a></li>
+</ul>
+</li>
+<li><a href="#timing" style=" font-size: 16px;">Timing</a>
+<ul>
+<li><a href="#clock" style=" font-size: 14px;">Clock Summary</a></li>
+<li><a href="#performance" style=" font-size: 14px;">Max Frequency Summary</a></li>
+<li><a href="#detail timing" style=" font-size: 14px;">Detail Timing Paths Informations</a></li>
+</ul>
+</li>
+</ul>
+</div><!-- catalog -->
+</div><!-- catalog_wrapper -->
+<div id="content">
+<h1><a name="about">Synthesis Messages</a></h1>
+<table class="summary_table">
+<tr>
+<td class="label">Report Title</td>
+<td>GowinSynthesis Report</td>
+</tr>
+<tr>
+<td class="label">Design File</td>
+<td>E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\audio_define.vh<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\audio_pkg.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\dfu_pkg.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_dcs\gowin_dcs.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_fclk\gowin_pll_fclk.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_fclk\gowin_pll_fclk_mod.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_gen24\gowin_pll_gen24.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_gen24\gowin_pll_gen24_mod.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_iis\gowin_pll_iis.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_iis\gowin_pll_iis_mod.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_usb\gowin_pll_usb.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_usb\gowin_pll_usb_mod.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\pll_init.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb2_0_softphy\usb2_0_softphy.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb_device_controller\usb_device_controller.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\spi_flash_controller\spi_flash_controller.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\spi_flash_controller\spi_phy.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\IIS_CLK_GEN.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\async_fifo.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_rx_iis2pcm.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_rx_pcm2usb.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_tx_pcm2iis.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_tx_usb2pcm.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\speaker_feedback.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_audio_descriptor.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\clk_cross_fifo.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_rx_pkt_fifo.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_tx_pkt_fifo.v<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_in_buf.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_out_buf.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ep_top.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ram_in_mem.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ram_out_mem.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_in_buf.sv<br>
+E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_out_buf.sv<br>
+</td>
+</tr>
+<tr>
+<td class="label">GowinSynthesis Constraints File</td>
+<td>---</td>
+</tr>
+<tr>
+<td class="label">Tool Version</td>
+<td>V1.9.12.03 (64-bit)</td>
+</tr>
+<tr>
+<td class="label">Part Number</td>
+<td>GW5A-LV25UG324C2/I1</td>
+</tr>
+<tr>
+<td class="label">Device</td>
+<td>GW5A-25</td>
+</tr>
+<tr>
+<td class="label">Device Version</td>
+<td>A</td>
+</tr>
+<tr>
+<td class="label">Created Time</td>
+<td>Mon Aug 24 09:18:34 2026
+</td>
+</tr>
+<tr>
+<td class="label">Legal Announcement</td>
+<td>Copyright (C)2014-2026 Gowin Semiconductor Corporation. ALL rights reserved.</td>
+</tr>
+</table>
+<h1><a name="summary">Synthesis Details</a></h1>
+<table class="summary_table">
+<tr>
+<td class="label">Top Level Module</td>
+<td>Top</td>
+</tr>
+<tr>
+<td class="label">Synthesis Process</td>
+<td>Running parser:<br/>&nbsp;&nbsp;&nbsp;&nbsp;CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s, Peak memory usage = 339.883MB<br/>Running netlist conversion:<br/>&nbsp;&nbsp;&nbsp;&nbsp;CPU time = 0h 0m 0s, Elapsed time = 0h 0m 0s, Peak memory usage = 0MB<br/>Running device independent optimization:<br/>&nbsp;&nbsp;&nbsp;&nbsp;Optimizing Phase 0: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s, Peak memory usage = 339.883MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Optimizing Phase 1: CPU time = 0h 0m 0.5s, Elapsed time = 0h 0m 0.524s, Peak memory usage = 339.883MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Optimizing Phase 2: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s, Peak memory usage = 339.883MB<br/>Running inference:<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 0: CPU time = 0h 0m 0.984s, Elapsed time = 0h 0m 0.986s, Peak memory usage = 339.883MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 1: CPU time = 0h 0m 0.046s, Elapsed time = 0h 0m 0.049s, Peak memory usage = 339.883MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 2: CPU time = 0h 0m 0.093s, Elapsed time = 0h 0m 0.086s, Peak memory usage = 339.883MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Inferring Phase 3: CPU time = 0h 0m 0.046s, Elapsed time = 0h 0m 0.052s, Peak memory usage = 339.883MB<br/>Running technical mapping:<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 0: CPU time = 0h 0m 1s, Elapsed time = 0h 0m 1s, Peak memory usage = 339.883MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 1: CPU time = 0h 0m 0.25s, Elapsed time = 0h 0m 0.247s, Peak memory usage = 339.883MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 2: CPU time = 0h 0m 0.218s, Elapsed time = 0h 0m 0.228s, Peak memory usage = 339.883MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 3: CPU time = 0h 0m 13s, Elapsed time = 0h 0m 13s, Peak memory usage = 339.883MB<br/>&nbsp;&nbsp;&nbsp;&nbsp;Tech-Mapping Phase 4: CPU time = 0h 0m 0.671s, Elapsed time = 0h 0m 0.679s, Peak memory usage = 339.883MB<br/>Generate output files:<br/>&nbsp;&nbsp;&nbsp;&nbsp;CPU time = 0h 0m 0.64s, Elapsed time = 0h 0m 0.64s, Peak memory usage = 376.879MB<br/></td>
+</tr>
+<tr>
+<td class="label">Total Time and Memory Usage</td>
+<td>CPU time = 0h 0m 20s, Elapsed time = 0h 0m 20s, Peak memory usage = 376.879MB</td>
+</tr>
+</table>
+<h1><a name="resource">Resource</a></h1>
+<h2><a name="usage">Resource Usage Summary</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label"><b>Resource</b></td>
+<td><b>Usage</b></td>
+</tr>
+<tr>
+<td class="label"><b>I/O Port </b></td>
+<td>9</td>
+</tr>
+<tr>
+<td class="label"><b>I/O Buf </b></td>
+<td>8</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspIBUF</td>
+<td>3</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspOBUF</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspTBUF</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspIOBUF</td>
+<td>2</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspELVDS_IOBUF</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label"><b>Register </b></td>
+<td>5877</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFSE</td>
+<td>41</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFRE</td>
+<td>1847</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFPE</td>
+<td>53</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDFFCE</td>
+<td>3936</td>
+</tr>
+<tr>
+<td class="label"><b>LUT </b></td>
+<td>8061</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspLUT2</td>
+<td>1379</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspLUT3</td>
+<td>2628</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspLUT4</td>
+<td>4054</td>
+</tr>
+<tr>
+<td class="label"><b>ALU </b></td>
+<td>571</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspALU</td>
+<td>571</td>
+</tr>
+<tr>
+<td class="label"><b>INV </b></td>
+<td>34</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspINV</td>
+<td>34</td>
+</tr>
+<tr>
+<td class="label"><b>IOLOGIC </b></td>
+<td>4</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspIDES8</td>
+<td>2</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspIDES16</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspOSER16</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label"><b>DSP </b></td>
+<td></td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspMULTALU27X18</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspMULT12X12</td>
+<td>2</td>
+</tr>
+<tr>
+<td class="label"><b>BSRAM </b></td>
+<td>48</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspSDPB</td>
+<td>8</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspSDPX9B</td>
+<td>36</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbsppROM</td>
+<td>4</td>
+</tr>
+<tr>
+<td class="label"><b>CLOCK </b></td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspCLKDIV</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDCS</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspDHCE</td>
+<td>1</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp&nbsp&nbspPLLA</td>
+<td>4</td>
+</tr>
+</table>
+<h2><a name="utilization">Resource Utilization Summary</a></h2>
+<table class="summary_table">
+<tr>
+<td class="label"><b>Resource</b></td>
+<td><b>Usage</b></td>
+<td><b>Utilization</b></td>
+</tr>
+<tr>
+<td class="label">Logic</td>
+<td>8666(8095 LUT, 571 ALU) / 23040</td>
+<td>38%</td>
+</tr>
+<tr>
+<td class="label">Register</td>
+<td>5877 / 23685</td>
+<td>25%</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp--Register as Latch</td>
+<td>0 / 23685</td>
+<td>0%</td>
+</tr>
+<tr>
+<td class="label">&nbsp&nbsp--Register as FF</td>
+<td>5877 / 23685</td>
+<td>25%</td>
+</tr>
+<tr>
+<td class="label">BSRAM</td>
+<td>48 / 56</td>
+<td>86%</td>
+</tr>
+</table>
+<h1><a name="timing">Timing</a></h1>
+<h2><a name="clock">Clock Summary:</a></h2>
+<table class="summary_table">
+<tr>
+<th>NO.</th>
+<th>Clock Name</th>
+<th>Type</th>
+<th>Period</th>
+<th>Frequency(MHz)</th>
+<th>Rise</th>
+<th>Fall</th>
+<th>Source</th>
+<th>Master</th>
+<th>Object</th>
+</tr>
+<tr>
+<td>1</td>
+<td>CLK_IN</td>
+<td>Base</td>
+<td>20.000</td>
+<td>50.000</td>
+<td>0.000</td>
+<td>10.000</td>
+<td> </td>
+<td> </td>
+<td>CLK_IN_ibuf/I </td>
+</tr>
+<tr>
+<td>2</td>
+<td>Gowin_DCS_inst/xmclk</td>
+<td>Base</td>
+<td>10.000</td>
+<td>100.000</td>
+<td>0.000</td>
+<td>5.000</td>
+<td> </td>
+<td> </td>
+<td>Gowin_DCS_inst/dcs_inst/CLKOUT </td>
+</tr>
+<tr>
+<td>3</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+<td>Generated</td>
+<td>5.000</td>
+<td>200.000</td>
+<td>0.000</td>
+<td>2.500</td>
+<td>Gowin_DCS_inst/dcs_inst/CLKOUT</td>
+<td>Gowin_DCS_inst/xmclk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0 </td>
+</tr>
+<tr>
+<td>4</td>
+<td>pll0/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+<td>Generated</td>
+<td>41.667</td>
+<td>24.000</td>
+<td>0.000</td>
+<td>20.833</td>
+<td>CLK_IN_ibuf/I</td>
+<td>CLK_IN</td>
+<td>pll0/u_pll/PLLA_inst/CLKOUT0 </td>
+</tr>
+<tr>
+<td>5</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+<td>Generated</td>
+<td>16.667</td>
+<td>60.000</td>
+<td>0.000</td>
+<td>8.333</td>
+<td>pll0/u_pll/PLLA_inst/CLKOUT0</td>
+<td>pll0/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0 </td>
+</tr>
+<tr>
+<td>6</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT1.default_gen_clk</td>
+<td>Generated</td>
+<td>1.042</td>
+<td>960.000</td>
+<td>0.000</td>
+<td>0.521</td>
+<td>pll0/u_pll/PLLA_inst/CLKOUT0</td>
+<td>pll0/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT1 </td>
+</tr>
+<tr>
+<td>7</td>
+<td>u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/clkdiv_inst/CLKOUT.default_gen_clk</td>
+<td>Generated</td>
+<td>8.333</td>
+<td>120.000</td>
+<td>0.000</td>
+<td>4.167</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT1</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT1.default_gen_clk</td>
+<td>u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/clkdiv_inst/CLKOUT </td>
+</tr>
+</table>
+<h2><a name="performance">Max Frequency Summary:</a></h2>
+<table class="summary_table">
+<tr>
+<th>NO.</th>
+<th>Clock Name</th>
+<th>Constraint</th>
+<th>Actual Fmax</th>
+<th>Logic Level</th>
+<th>Entity</th>
+</tr>
+<tr>
+<td>1</td>
+<td>CLK_IN</td>
+<td>50.000(MHz)</td>
+<td>234.017(MHz)</td>
+<td>7</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Gowin_DCS_inst/xmclk</td>
+<td>100.000(MHz)</td>
+<td>224.060(MHz)</td>
+<td>7</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>3</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+<td>200.000(MHz)</td>
+<td>173.693(MHz)</td>
+<td>9</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>4</td>
+<td>pll0/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+<td>24.000(MHz)</td>
+<td>236.206(MHz)</td>
+<td>7</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>5</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+<td>60.000(MHz)</td>
+<td>97.637(MHz)</td>
+<td>16</td>
+<td>TOP</td>
+</tr>
+<tr>
+<td>6</td>
+<td>u_USB_SoftPHY_Top/usb2_0_softphy/u_usb_20_phy_utmi/u_usb2_0_softphy/u_usb_phy_hs/clkdiv_inst/CLKOUT.default_gen_clk</td>
+<td>120.000(MHz)</td>
+<td>198.981(MHz)</td>
+<td>8</td>
+<td>TOP</td>
+</tr>
+</table>
+<h2><a name="detail timing">Detail Timing Paths Information</a></h2>
+<h3>Path&nbsp1</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.624</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>39.083</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>usb2pcm_inst1/s_sample_freq_3_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>3</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/I2</td>
+</tr>
+<tr>
+<td>35.670</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/F</td>
+</tr>
+<tr>
+<td>35.940</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/I2</td>
+</tr>
+<tr>
+<td>36.272</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/F</td>
+</tr>
+<tr>
+<td>36.542</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/I2</td>
+</tr>
+<tr>
+<td>36.874</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/F</td>
+</tr>
+<tr>
+<td>37.144</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/I0</td>
+</tr>
+<tr>
+<td>37.523</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/F</td>
+</tr>
+<tr>
+<td>37.793</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/I0</td>
+</tr>
+<tr>
+<td>38.172</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>14</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/F</td>
+</tr>
+<tr>
+<td>38.442</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n122_s16/I1</td>
+</tr>
+<tr>
+<td>38.813</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n122_s16/F</td>
+</tr>
+<tr>
+<td>39.083</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_3_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_3_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>usb2pcm_inst1/s_sample_freq_3_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_3_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>8</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.505, 50.701%; route: 2.160, 43.724%; tC2Q: 0.275, 5.575%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp2</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.624</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>39.083</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>usb2pcm_inst1/s_sample_freq_4_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>3</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/I2</td>
+</tr>
+<tr>
+<td>35.670</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/F</td>
+</tr>
+<tr>
+<td>35.940</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/I2</td>
+</tr>
+<tr>
+<td>36.272</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/F</td>
+</tr>
+<tr>
+<td>36.542</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/I2</td>
+</tr>
+<tr>
+<td>36.874</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/F</td>
+</tr>
+<tr>
+<td>37.144</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/I0</td>
+</tr>
+<tr>
+<td>37.523</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/F</td>
+</tr>
+<tr>
+<td>37.793</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/I0</td>
+</tr>
+<tr>
+<td>38.172</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>14</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/F</td>
+</tr>
+<tr>
+<td>38.442</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n121_s16/I1</td>
+</tr>
+<tr>
+<td>38.813</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n121_s16/F</td>
+</tr>
+<tr>
+<td>39.083</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_4_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_4_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>usb2pcm_inst1/s_sample_freq_4_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_4_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>8</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.505, 50.701%; route: 2.160, 43.724%; tC2Q: 0.275, 5.575%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp3</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.624</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>39.083</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>usb2pcm_inst1/s_sample_freq_5_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>3</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/I2</td>
+</tr>
+<tr>
+<td>35.670</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/F</td>
+</tr>
+<tr>
+<td>35.940</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/I2</td>
+</tr>
+<tr>
+<td>36.272</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/F</td>
+</tr>
+<tr>
+<td>36.542</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/I2</td>
+</tr>
+<tr>
+<td>36.874</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/F</td>
+</tr>
+<tr>
+<td>37.144</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/I0</td>
+</tr>
+<tr>
+<td>37.523</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/F</td>
+</tr>
+<tr>
+<td>37.793</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/I0</td>
+</tr>
+<tr>
+<td>38.172</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>14</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/F</td>
+</tr>
+<tr>
+<td>38.442</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n120_s16/I1</td>
+</tr>
+<tr>
+<td>38.813</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n120_s16/F</td>
+</tr>
+<tr>
+<td>39.083</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_5_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_5_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>usb2pcm_inst1/s_sample_freq_5_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_5_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>8</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.505, 50.701%; route: 2.160, 43.724%; tC2Q: 0.275, 5.575%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp4</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.624</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>39.083</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>usb2pcm_inst1/s_sample_freq_6_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>3</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/I2</td>
+</tr>
+<tr>
+<td>35.670</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/F</td>
+</tr>
+<tr>
+<td>35.940</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/I2</td>
+</tr>
+<tr>
+<td>36.272</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/F</td>
+</tr>
+<tr>
+<td>36.542</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/I2</td>
+</tr>
+<tr>
+<td>36.874</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/F</td>
+</tr>
+<tr>
+<td>37.144</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/I0</td>
+</tr>
+<tr>
+<td>37.523</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/F</td>
+</tr>
+<tr>
+<td>37.793</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/I0</td>
+</tr>
+<tr>
+<td>38.172</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>14</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/F</td>
+</tr>
+<tr>
+<td>38.442</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n119_s16/I1</td>
+</tr>
+<tr>
+<td>38.813</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n119_s16/F</td>
+</tr>
+<tr>
+<td>39.083</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_6_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_6_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>usb2pcm_inst1/s_sample_freq_6_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_6_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>8</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.505, 50.701%; route: 2.160, 43.724%; tC2Q: 0.275, 5.575%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp5</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.624</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>39.083</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>usb2pcm_inst1/s_sample_freq_7_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>3</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/I2</td>
+</tr>
+<tr>
+<td>35.670</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/F</td>
+</tr>
+<tr>
+<td>35.940</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/I2</td>
+</tr>
+<tr>
+<td>36.272</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/F</td>
+</tr>
+<tr>
+<td>36.542</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/I2</td>
+</tr>
+<tr>
+<td>36.874</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/F</td>
+</tr>
+<tr>
+<td>37.144</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/I0</td>
+</tr>
+<tr>
+<td>37.523</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/F</td>
+</tr>
+<tr>
+<td>37.793</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/I0</td>
+</tr>
+<tr>
+<td>38.172</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>14</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/F</td>
+</tr>
+<tr>
+<td>38.442</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n118_s16/I1</td>
+</tr>
+<tr>
+<td>38.813</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n118_s16/F</td>
+</tr>
+<tr>
+<td>39.083</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_7_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_7_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>usb2pcm_inst1/s_sample_freq_7_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_7_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>8</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.505, 50.701%; route: 2.160, 43.724%; tC2Q: 0.275, 5.575%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp6</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.624</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>39.083</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>usb2pcm_inst1/s_sample_freq_8_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>3</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/I2</td>
+</tr>
+<tr>
+<td>35.670</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/F</td>
+</tr>
+<tr>
+<td>35.940</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/I2</td>
+</tr>
+<tr>
+<td>36.272</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/F</td>
+</tr>
+<tr>
+<td>36.542</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/I2</td>
+</tr>
+<tr>
+<td>36.874</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/F</td>
+</tr>
+<tr>
+<td>37.144</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/I0</td>
+</tr>
+<tr>
+<td>37.523</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/F</td>
+</tr>
+<tr>
+<td>37.793</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/I0</td>
+</tr>
+<tr>
+<td>38.172</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>14</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/F</td>
+</tr>
+<tr>
+<td>38.442</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n117_s16/I1</td>
+</tr>
+<tr>
+<td>38.813</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n117_s16/F</td>
+</tr>
+<tr>
+<td>39.083</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_8_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_8_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>usb2pcm_inst1/s_sample_freq_8_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_8_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>8</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.505, 50.701%; route: 2.160, 43.724%; tC2Q: 0.275, 5.575%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp7</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.624</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>39.083</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>usb2pcm_inst1/s_sample_freq_9_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/sample_rate_cur_3_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>3</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s18/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/I2</td>
+</tr>
+<tr>
+<td>35.670</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s16/F</td>
+</tr>
+<tr>
+<td>35.940</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/I2</td>
+</tr>
+<tr>
+<td>36.272</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s6/F</td>
+</tr>
+<tr>
+<td>36.542</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/I2</td>
+</tr>
+<tr>
+<td>36.874</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_0_s1/F</td>
+</tr>
+<tr>
+<td>37.144</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/I0</td>
+</tr>
+<tr>
+<td>37.523</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>2</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_3_s0/F</td>
+</tr>
+<tr>
+<td>37.793</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/I0</td>
+</tr>
+<tr>
+<td>38.172</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>14</td>
+<td>uac_ctrl_inst/uac_rx_cfg.freq_1_s/F</td>
+</tr>
+<tr>
+<td>38.442</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n116_s16/I1</td>
+</tr>
+<tr>
+<td>38.813</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>3</td>
+<td>u_usb_ep_top/gen_ep_logic[2].gen_uac_in.u_uac_in_buf/n116_s16/F</td>
+</tr>
+<tr>
+<td>39.083</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_9_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_9_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>usb2pcm_inst1/s_sample_freq_9_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>usb2pcm_inst1/s_sample_freq_9_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>8</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.505, 50.701%; route: 2.160, 43.724%; tC2Q: 0.275, 5.575%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp8</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.008</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>38.467</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_1_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>5</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/I2</td>
+</tr>
+<tr>
+<td>35.021</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/F</td>
+</tr>
+<tr>
+<td>35.291</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/I1</td>
+</tr>
+<tr>
+<td>35.663</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/F</td>
+</tr>
+<tr>
+<td>35.933</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/I1</td>
+</tr>
+<tr>
+<td>36.304</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/F</td>
+</tr>
+<tr>
+<td>36.574</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/I1</td>
+</tr>
+<tr>
+<td>36.946</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/F</td>
+</tr>
+<tr>
+<td>37.216</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/I2</td>
+</tr>
+<tr>
+<td>37.548</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/F</td>
+</tr>
+<tr>
+<td>37.818</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n52_s2/I0</td>
+</tr>
+<tr>
+<td>38.197</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n52_s2/F</td>
+</tr>
+<tr>
+<td>38.467</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_1_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_1_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_1_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_1_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.158, 49.916%; route: 1.890, 43.714%; tC2Q: 0.275, 6.370%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp9</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.008</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>38.467</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_2_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>5</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/I2</td>
+</tr>
+<tr>
+<td>35.021</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/F</td>
+</tr>
+<tr>
+<td>35.291</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/I1</td>
+</tr>
+<tr>
+<td>35.663</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/F</td>
+</tr>
+<tr>
+<td>35.933</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/I1</td>
+</tr>
+<tr>
+<td>36.304</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/F</td>
+</tr>
+<tr>
+<td>36.574</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/I1</td>
+</tr>
+<tr>
+<td>36.946</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/F</td>
+</tr>
+<tr>
+<td>37.216</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/I2</td>
+</tr>
+<tr>
+<td>37.548</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/F</td>
+</tr>
+<tr>
+<td>37.818</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n51_s4/I0</td>
+</tr>
+<tr>
+<td>38.197</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n51_s4/F</td>
+</tr>
+<tr>
+<td>38.467</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_2_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_2_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_2_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_2_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.158, 49.916%; route: 1.890, 43.714%; tC2Q: 0.275, 6.370%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp10</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.008</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>38.467</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_4_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>5</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/I2</td>
+</tr>
+<tr>
+<td>35.021</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/F</td>
+</tr>
+<tr>
+<td>35.291</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/I1</td>
+</tr>
+<tr>
+<td>35.663</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/F</td>
+</tr>
+<tr>
+<td>35.933</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/I1</td>
+</tr>
+<tr>
+<td>36.304</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/F</td>
+</tr>
+<tr>
+<td>36.574</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/I1</td>
+</tr>
+<tr>
+<td>36.946</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/F</td>
+</tr>
+<tr>
+<td>37.216</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/I2</td>
+</tr>
+<tr>
+<td>37.548</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/F</td>
+</tr>
+<tr>
+<td>37.818</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n49_s2/I0</td>
+</tr>
+<tr>
+<td>38.197</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n49_s2/F</td>
+</tr>
+<tr>
+<td>38.467</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_4_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_4_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_4_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_4_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.158, 49.916%; route: 1.890, 43.714%; tC2Q: 0.275, 6.370%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp11</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.008</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>38.467</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_5_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>5</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/I2</td>
+</tr>
+<tr>
+<td>35.021</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/F</td>
+</tr>
+<tr>
+<td>35.291</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/I1</td>
+</tr>
+<tr>
+<td>35.663</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/F</td>
+</tr>
+<tr>
+<td>35.933</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/I1</td>
+</tr>
+<tr>
+<td>36.304</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/F</td>
+</tr>
+<tr>
+<td>36.574</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/I1</td>
+</tr>
+<tr>
+<td>36.946</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/F</td>
+</tr>
+<tr>
+<td>37.216</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/I2</td>
+</tr>
+<tr>
+<td>37.548</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/F</td>
+</tr>
+<tr>
+<td>37.818</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n48_s4/I0</td>
+</tr>
+<tr>
+<td>38.197</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n48_s4/F</td>
+</tr>
+<tr>
+<td>38.467</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_5_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_5_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_5_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_5_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.158, 49.916%; route: 1.890, 43.714%; tC2Q: 0.275, 6.370%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp12</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-3.001</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>38.460</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_0_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>5</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/I2</td>
+</tr>
+<tr>
+<td>35.021</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/F</td>
+</tr>
+<tr>
+<td>35.291</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/I1</td>
+</tr>
+<tr>
+<td>35.663</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/F</td>
+</tr>
+<tr>
+<td>35.933</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/I1</td>
+</tr>
+<tr>
+<td>36.304</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/F</td>
+</tr>
+<tr>
+<td>36.574</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/I1</td>
+</tr>
+<tr>
+<td>36.946</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/F</td>
+</tr>
+<tr>
+<td>37.216</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/I2</td>
+</tr>
+<tr>
+<td>37.548</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/F</td>
+</tr>
+<tr>
+<td>37.818</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s2/I1</td>
+</tr>
+<tr>
+<td>38.190</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s2/F</td>
+</tr>
+<tr>
+<td>38.460</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_0_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_0_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_0_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_0_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.151, 49.834%; route: 1.890, 43.786%; tC2Q: 0.275, 6.380%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp13</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-2.961</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>38.420</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_3_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>5</td>
+<td>speaker_CLK_GEN_inst/s_bclk_div_1_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/I2</td>
+</tr>
+<tr>
+<td>35.021</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s11/F</td>
+</tr>
+<tr>
+<td>35.291</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/I1</td>
+</tr>
+<tr>
+<td>35.663</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s10/F</td>
+</tr>
+<tr>
+<td>35.933</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/I1</td>
+</tr>
+<tr>
+<td>36.304</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s6/F</td>
+</tr>
+<tr>
+<td>36.574</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/I1</td>
+</tr>
+<tr>
+<td>36.946</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s4/F</td>
+</tr>
+<tr>
+<td>37.216</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/I2</td>
+</tr>
+<tr>
+<td>37.548</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n53_s3/F</td>
+</tr>
+<tr>
+<td>37.818</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n50_s2/I2</td>
+</tr>
+<tr>
+<td>38.150</td>
+<td>0.332</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/n50_s2/F</td>
+</tr>
+<tr>
+<td>38.420</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_3_s0/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_3_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_3_s0</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>speaker_CLK_GEN_inst/iis_gen_inst/clk_cnt_3_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>7</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 2.111, 49.369%; route: 1.890, 44.192%; tC2Q: 0.275, 6.439%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp14</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.996</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.277</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.281</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_0_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/I0</td>
+</tr>
+<tr>
+<td>37.007</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/F</td>
+</tr>
+<tr>
+<td>37.277</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_0_s0/CE</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_0_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_0_s0</td>
+</tr>
+<tr>
+<td>35.281</td>
+<td>-0.224</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_0_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.508, 48.133%; route: 1.350, 43.079%; tC2Q: 0.275, 8.788%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp15</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.996</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.277</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.281</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_1_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/I0</td>
+</tr>
+<tr>
+<td>37.007</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/F</td>
+</tr>
+<tr>
+<td>37.277</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_1_s0/CE</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_1_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_1_s0</td>
+</tr>
+<tr>
+<td>35.281</td>
+<td>-0.224</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_1_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.508, 48.133%; route: 1.350, 43.079%; tC2Q: 0.275, 8.788%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp16</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.996</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.277</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.281</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_2_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/I0</td>
+</tr>
+<tr>
+<td>37.007</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/F</td>
+</tr>
+<tr>
+<td>37.277</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_2_s0/CE</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_2_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_2_s0</td>
+</tr>
+<tr>
+<td>35.281</td>
+<td>-0.224</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_2_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.508, 48.133%; route: 1.350, 43.079%; tC2Q: 0.275, 8.788%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp17</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.996</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.277</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.281</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_3_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/I0</td>
+</tr>
+<tr>
+<td>37.007</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/F</td>
+</tr>
+<tr>
+<td>37.277</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_3_s0/CE</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_3_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_3_s0</td>
+</tr>
+<tr>
+<td>35.281</td>
+<td>-0.224</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_3_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.508, 48.133%; route: 1.350, 43.079%; tC2Q: 0.275, 8.788%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp18</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.996</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.277</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.281</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_4_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/I0</td>
+</tr>
+<tr>
+<td>37.007</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/F</td>
+</tr>
+<tr>
+<td>37.277</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_4_s0/CE</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_4_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_4_s0</td>
+</tr>
+<tr>
+<td>35.281</td>
+<td>-0.224</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_4_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.508, 48.133%; route: 1.350, 43.079%; tC2Q: 0.275, 8.788%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp19</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.996</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.277</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.281</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s0</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/I0</td>
+</tr>
+<tr>
+<td>37.007</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>6</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s7/F</td>
+</tr>
+<tr>
+<td>37.277</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s0/CE</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s0/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s0</td>
+</tr>
+<tr>
+<td>35.281</td>
+<td>-0.224</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s0</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.508, 48.133%; route: 1.350, 43.079%; tC2Q: 0.275, 8.788%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp20</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.818</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.277</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/state_0_s4</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s6/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n5379_s3/I0</td>
+</tr>
+<tr>
+<td>37.007</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n5379_s3/F</td>
+</tr>
+<tr>
+<td>37.277</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/state_0_s4/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/state_0_s4/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/state_0_s4</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/state_0_s4</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.508, 48.133%; route: 1.350, 43.079%; tC2Q: 0.275, 8.788%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp21</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.811</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.270</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_24_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>8</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4670_s3/I1</td>
+</tr>
+<tr>
+<td>37.000</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4670_s3/F</td>
+</tr>
+<tr>
+<td>37.270</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_24_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_24_s1/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_24_s1</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_24_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.501, 48.014%; route: 1.350, 43.178%; tC2Q: 0.275, 8.808%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp22</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.811</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.270</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_25_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>8</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4669_s3/I1</td>
+</tr>
+<tr>
+<td>37.000</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4669_s3/F</td>
+</tr>
+<tr>
+<td>37.270</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_25_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_25_s1/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_25_s1</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_25_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.501, 48.014%; route: 1.350, 43.178%; tC2Q: 0.275, 8.808%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp23</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.811</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.270</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_26_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>8</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4668_s3/I1</td>
+</tr>
+<tr>
+<td>37.000</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4668_s3/F</td>
+</tr>
+<tr>
+<td>37.270</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_26_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_26_s1/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_26_s1</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_26_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.501, 48.014%; route: 1.350, 43.178%; tC2Q: 0.275, 8.808%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp24</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.811</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.270</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_27_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>8</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4667_s3/I1</td>
+</tr>
+<tr>
+<td>37.000</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4667_s3/F</td>
+</tr>
+<tr>
+<td>37.270</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_27_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_27_s1/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_27_s1</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_27_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.501, 48.014%; route: 1.350, 43.178%; tC2Q: 0.275, 8.808%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+<h3>Path&nbsp25</h3>
+<b>Path Summary:</b></br>
+<table class="summary_table">
+<tr>
+<td class="label">Slack</td>
+<td>-1.811</td>
+</tr>
+<tr>
+<td class="label">Data Arrival Time</td>
+<td>37.270</td>
+</tr>
+<tr>
+<td class="label">Data Required Time</td>
+<td>35.459</td>
+</tr>
+<tr>
+<td class="label">From</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0</td>
+</tr>
+<tr>
+<td class="label">To</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_28_s1</td>
+</tr>
+<tr>
+<td class="label">Launch Clk</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+<tr>
+<td class="label">Latch Clk</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk[R]</td>
+</tr>
+</table>
+<b>Data Arrival Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>33.333</td>
+<td>33.333</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>33.333</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>33.873</td>
+<td>0.540</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2616</td>
+<td>pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>34.143</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/CLK</td>
+</tr>
+<tr>
+<td>34.419</td>
+<td>0.275</td>
+<td>tC2Q</td>
+<td>RR</td>
+<td>4</td>
+<td>uac_ctrl_inst/rx_data_bits_5_s0/Q</td>
+</tr>
+<tr>
+<td>34.689</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/I0</td>
+</tr>
+<tr>
+<td>35.068</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>27</td>
+<td>audio_rx_pcm2usb_inst/rx_bit_depth_3_s7/F</td>
+</tr>
+<tr>
+<td>35.338</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/I0</td>
+</tr>
+<tr>
+<td>35.717</td>
+<td>0.379</td>
+<td>tINS</td>
+<td>RR</td>
+<td>5</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_23_s5/F</td>
+</tr>
+<tr>
+<td>35.987</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/I1</td>
+</tr>
+<tr>
+<td>36.358</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>8</td>
+<td>audio_rx_pcm2usb_inst/out_ch_cnt_5_s8/F</td>
+</tr>
+<tr>
+<td>36.628</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4666_s3/I1</td>
+</tr>
+<tr>
+<td>37.000</td>
+<td>0.372</td>
+<td>tINS</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/n4666_s3/F</td>
+</tr>
+<tr>
+<td>37.270</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_28_s1/D</td>
+</tr>
+</table>
+<b>Data Required Path:</b>
+<table class="summary_table">
+<tr>
+<th>AT</th>
+<th>DELAY</th>
+<th>TYPE</th>
+<th>RF</th>
+<th>FANOUT</th>
+<th>NODE</th>
+</tr>
+<tr>
+<td>35.000</td>
+<td>35.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>active clock edge time</td>
+</tr>
+<tr>
+<td>35.000</td>
+<td>0.000</td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0.default_gen_clk</td>
+</tr>
+<tr>
+<td>35.270</td>
+<td>0.270</td>
+<td>tCL</td>
+<td>RR</td>
+<td>2728</td>
+<td>iis_pll1/u_pll/PLLA_inst/CLKOUT0</td>
+</tr>
+<tr>
+<td>35.540</td>
+<td>0.270</td>
+<td>tNET</td>
+<td>RR</td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_28_s1/CLK</td>
+</tr>
+<tr>
+<td>35.505</td>
+<td>-0.035</td>
+<td>tUnc</td>
+<td> </td>
+<td> </td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_28_s1</td>
+</tr>
+<tr>
+<td>35.459</td>
+<td>-0.046</td>
+<td>tSu</td>
+<td> </td>
+<td>1</td>
+<td>audio_rx_pcm2usb_inst/tx_fifo_wr_data_28_s1</td>
+</tr>
+</table>
+<b>Path Statistics:</b>
+<table class="summary_table">
+<tr>
+<td class="label">Clock Skew:</td>
+<td>-0.270</td>
+</tr>
+<tr>
+<td class="label">Setup Relationship:</td>
+<td>1.667</td>
+</tr>
+<tr>
+<td class="label">Logic Level:</td>
+<td>5</td>
+</tr>
+<tr>
+<td class="label">Arrival Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+<tr>
+<td class="label">Arrival Data Path Delay:</td><td> cell: 1.501, 48.014%; route: 1.350, 43.178%; tC2Q: 0.275, 8.808%</td></tr>
+<tr>
+<td class="label">Required Clock Path Delay:</td><td> cell: 0.000, 0.000%; route: 0.270, 100.000%</td></tr>
+</table>
+<br/>
+</div><!-- content -->
+</div><!-- main_wrapper -->
+</body>
+</html>

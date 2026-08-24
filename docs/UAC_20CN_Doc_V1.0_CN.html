@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>USB Audio Class 超带宽 设备 (20通道) 系统架构说明</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+        @page {
+            size: A4;
+            margin: 15mm 15mm;
+            background-color: #ffffff;
+        }
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            color: #333333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            font-size: 11pt;
+        }
+        h1, h2, h3, h4 {
+            color: #1e293b;
+            page-break-after: avoid;
+        }
+        h1 {
+            font-size: 18pt;
+            text-align: center;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-size: 14pt;
+            border-bottom: 1px solid #cbd5e1;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+        h3 {
+            font-size: 12pt;
+            margin-top: 15px;
+        }
+        p {
+            margin-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            page-break-inside: avoid;
+            font-size: 10pt;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f5f9;
+            font-weight: bold;
+            color: #0f172a;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        code {
+            font-family: Consolas, "Courier New", monospace;
+            background-color: #f1f5f9;
+            padding: 2px 4px;
+            border-radius: 3px;
+            font-size: 10pt;
+            color: #b91c1c;
+        }
+        pre {
+            background-color: #f1f5f9;
+            padding: 10px;
+            border-left: 4px solid #94a3b8;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 10pt;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            page-break-inside: avoid;
+        }
+        .header-meta {
+            text-align: center;
+            color: #64748b;
+            font-size: 10pt;
+            margin-bottom: 30px;
+        }
+        .warning-box {
+            border-left: 4px solid #ef4444;
+            background-color: #fef2f2;
+            padding: 12px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+            page-break-inside: avoid;
+        }
+        .info-box {
+            border-left: 4px solid #3b82f6;
+            background-color: #eff6ff;
+            padding: 12px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+            page-break-inside: avoid;
+        }
+        ul, ol {
+            margin-bottom: 10px;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        .img-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .no-border-table td, .no-border-table th {
+            border: none;
+            background-color: transparent;
+            padding: 5px;
+            text-align: center;
+        }
+        .no-border-table tr:nth-child(even) {
+            background-color: transparent;
+        }
+        @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            @page {
+                size: A4;
+                margin: 15mm;
+            }
+            body {
+                zoom: 1; 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>USB 超带宽 (20CN) 设备 系统架构说明</h1>
+    
+    <div class="header-meta">
+        <strong>文档版本:</strong> V1.0 &nbsp;&nbsp;|&nbsp;&nbsp; 
+        <strong>更新日期:</strong> 2026-08-21 <br>
+        <strong>项目描述:</strong> 基于 FPGA 的 20通道UAC超带宽 设备工程 
+    </div>
+
+    <h2>修订历史</h2>
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 10%;">版本</th>
+                <th style="width: 15%;">日期</th>
+                <th style="width: 60%;">描述</th>
+                <th style="width: 15%;">作者</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>V1.0</td>
+                <td>2026-08-21</td>
+                <td>初始版本，实现 UAC超带宽 音频回环（支持 20通道）功能</td>
+                <td>zefeng</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>1. 系统概述</h2>
+    <p>本工程基于 FPGA 实现了一个 USB 2.0 高速UAC音频设备，集成 <strong>UAC 2.0 超带宽音频播放设备</strong> 以及 <strong>UAC 2.0 超带宽音频接收设备</strong> 两个核心功能模块。</p>
+    <p>本工程需要在<strong> DK_START_GW5A-LV25UG324_v2.0 开发板</strong> 上运行。</p>
+    <p><strong>UAC 2.0 音频</strong>默认采用异步反馈（Asynchronous Feedback）同步模式。需要特别指出的是，部分主机驱动（如 XMOS 商业版）在工作时，即使设备描述符声明为异步反馈，也会强制以隐式反馈（Implicit Feedback）的形式下发数据，本工程的底层设计已完美兼容并支持此种强制隐式反馈场景。</p>
+
+    <p><strong>在音频规格方面</strong>，系统具备超高带宽吞吐能力，支持高达 20 通道的并发传输，全面兼容 44.1 kHz ~ 192 kHz 采样率与 16 / 24 / 32-bit 动态位深，底层物理接口可直接解析并输出 32-bit 并行 PCM 音频数据。</p>
+    <p>系统顶层模块 <code>Top</code> 集成了动态时钟切换（DCS）、USB 物理层 (SoftPHY)、USB 协议层以及具体的业务子系统，实现了从 USB 接口到底层音频回环 的数据互通。</p>
+
+    <h2>2. 外部硬件接口说明</h2>
+    <p>系统顶层 <code>Top</code> 暴露的物理引脚矩阵如下：</p>
+    <table>
+        <thead>
+            <tr>
+                <th>接口分类</th>
+                <th>信号引脚名称</th>
+                <th>方向</th>
+                <th>功能描述</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2"><strong>系统控制</strong></td>
+                <td><code>CLK_IN</code></td>
+                <td>Input</td>
+                <td>基础系统时钟输入</td>
+            </tr>
+            <tr>
+                <td><code>LED</code></td>
+                <td>Output</td>
+                <td>复位完成指示灯（系统复位释放后常亮）</td>
+            </tr>
+            <tr>
+                <td rowspan="4"><strong>USB 物理层</strong></td>
+                <td><code>usb_dxp_io</code> / <code>usb_dxn_io</code></td>
+                <td>Inout</td>
+                <td>USB DP/DN 差分数据总线</td>
+            </tr>
+            <tr>
+                <td><code>usb_rxdp_i</code> / <code>usb_rxdn_i</code></td>
+                <td>Input</td>
+                <td>USB 差分接收输入</td>
+            </tr>
+            <tr>
+                <td><code>usb_pullup_en_o</code></td>
+                <td>Output</td>
+                <td>USB D+ 1.5K 上拉电阻使能控制</td>
+            </tr>
+            <tr>
+                <td><code>usb_term_dp_io</code> / <code>usb_term_dn_io</code></td>
+                <td>Inout</td>
+                <td>USB 终端阻抗匹配引脚</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>3. 核心子系统分解</h2>
+    <p>系统内部按逻辑域划分为以下五个主要子系统：各个模块之间通过基于 FIFO 的流水线传输进行数据交互。</p>
+    
+    <div class="img-container">
+        <img src="./picture/functional_diagram.png" alt="Functional Diagram" style="display: block; margin: 30px auto; width: 90%; height: auto; max-width: 100%;">
+    </div>
+
+    <h3>3.1 时钟与复位管理 (Clock & Reset Management)</h3>
+    <ul>
+        <li><strong><code>Gowin_PLL_gen24</code></strong>：将输入主时钟倍频/分频生成 24MHz 系统基准工作时钟。</li>
+        <li><strong><code>Gowin_PLL_usb</code></strong>：核心 USB 时钟引擎，为 USB 物理层和控制器提供 dedicated 60MHz PHY 工作时钟 (<code>PHY_CLKOUT</code>) 及 960MHz 高频采样时钟 (<code>fclk_960M</code>)。</li>
+        <li><strong><code>Gowin_PLL_iis</code> & <code>Gowin_DCS</code></strong>：音频基准时钟源。<code>iis_pll0</code> 产生 49.152MHz (对应 48kHz 采样率家族) 与 45.1584MHz (对应 44.1kHz 采样率家族) 两路基准音频时钟。利用动态时钟选择模块 <code>Gowin_DCS</code> 根据主机下发的 <code>sample_rate</code> 自动无缝切换主音频时钟 <code>xmclk</code>。</li>
+        <li><strong><code>Gowin_PLL_fclk</code></strong>：二倍音频基准时钟源。提供给用于下游转换模块</li>
+        <li><strong>复位控制逻辑</strong>：结合 PLL 锁定信号 (<code>pll_locked</code>)、内部计数器延时，以及 DFU 模式切换时的定时断开逻辑 (<code>disconnect_timer</code>)，实现安全的异步复位与同步释放，确保总线重枚举与上电稳态。</li>
+    </ul>
+
+    <div class="warning-box">
+        <strong>注意!!</strong> 当前在 Gowin_PLL_iis 模块中生成的 IIS_CLK_49152 和 IIS_CLK_45158 时钟仅供测试。在正式工作/量产设计中，请务必以外部高精度晶振替代这两个内部生成的时钟，以保证音频质量。
+    </div>
+
+    <h3>3.2 USB 底层通信框架 (USB Core Framework)</h3>
+    <ul>
+        <li><strong><code>USB2_0_SoftPHY_Top</code> (USB 物理层)</strong>：在 FPGA 逻辑内部实现 USB 2.0 PHY 功能，直接驱动外部物理引脚，向协议层提供标准的 UTMI 接口。</li>
+        <li><strong><code>USB_Device_Controller_Top</code> (USB 核心控制器)</strong>：处理底层 USB 通信协议，涵盖包组装与解析、CRC 校验、事务处理及端点 (Endpoint) 数据路由。</li>
+        <li><strong><code>usb_desc</code> (设备描述符 ROM)</strong>：存放设备的枚举描述符信息（声明 VID: <code>0x33AA</code>, PID: <code>0x1911</code>），支持根据是否处于 DFU 模式 (<code>i_dfu_mode</code>) 动态切换配置描述符拓扑。（该项目中不支持DFU模式）</li>
+        <li><strong><code>usb_ep_top</code> (端点管理器)</strong>：实现 USB 端点数据路由。本工程配置如下：
+            <ul>
+                <li><strong>EP0</strong>：默认控制端点；</li>
+                <li><strong>EP1 (OUT)</strong>：UAC 音频下行 Speaker 端点（采用 Audio 专用缓存）；</li>
+                <li><strong>EP1 (IN) / EP81</strong>：Speaker 异步反馈端点；</li>
+                <li><strong>EP2 (IN)</strong>：UAC 音频上行 Microphone 端点（采用 Audio 专用缓存）。</li>
+            </ul>
+        </li>
+        <li><strong><code>USB_EP0_ctrl</code> (USB 特定类请求控制器)</strong>：解析 EP0 Setup 包，拦截并处理 UAC 特定类请求（采样率设置、静音、音量调节）。</li>
+    </ul>
+
+    <div class="info-box">
+        <strong>技术支持:</strong> 有关底层时序与接口的具体协议时序图，请参考《Gowin USB 2.0 SoftPHY IP 用户指南》与《Gowin USB 2.0 Device Controller IP 用户指南》。
+    </div>
+
+    <h3>3.3 UAC Hi-Fi 音频播放子系统 (USB Audio Class Subsystem)</h3>
+    <p>本子系统负责实现 USB 音频功能，完成 USB 接口与音频 32-bit PCM并行信号之间的数据转换与传输。</p>
+    <ul>
+        <li><strong><code>IIS_CLK_GEN</code> (IIS 时钟生成器)</strong>：基于当前采样率与数据位数，实时生成 <code>dac_bclk</code> 和 <code>dac_lrclk</code>。</li>
+        <li><strong><code>audio_tx_usb2pcm</code> (扬声器32位并行PCM数据转化)</strong>：实现 USB 8 位并行数据流到 32 位并行 PCM 数据的重组转化。</li>
+        <li><strong><code>speaker_feedback</code> (异步反馈模块)</strong>：通过测量本地音频时钟（<code>xmclk</code>）相对 USB 帧起始信号（<code>usb_sof</code>）的周期数，动态计算 16.16 格式的反馈系数，通过 EP81 回传给主机，保证主机发包速率与本地消耗速率精准匹配。</li>
+        <li><strong><code>audio_rx_pcm2usb</code> (麦克风32位并行PCM数据转化)</strong>：实现 32 位并行 PCM 数据流到 USB 8 位并行数据 的重组转化。</li>
+    </ul>
+
+    <h2>4. 参数说明与配置指南</h2>
+    <p>本工程采用高度参数化的设计，用户可通过修改各子系统顶层模块的 <code>parameter</code> 或内部常量，快速裁剪系统功能与存储容量：</p>
+
+    <h3>4.1 全局工作模式宏定义 (<code>audio_define.vh</code>)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>宏定义参数</th>
+                <th>功能描述</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>CHANNEL_NUM</code></td>
+                <td>该参数定义 UAC回环设备 支持的通道数，当前版本固定为20。</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>4.2 端点与接口映射参数 (<code>usb_ep_top</code>)</h3>
+    <p>该模块负责统筹所有端点的底层硬件资源与数据链路路由。系统采用灵活的参数化映射机制，通过独立配置以下映射表，可以为不同端点号 (Endpoint Number) 动态指派具体的业务场景以及最合适的缓存架构。</p>
+    
+    <p><strong>模式定义说明：</strong></p>
+    <ul>
+        <li><code>0</code>: DISABLE (端点禁用)</li>
+        <li><code>1</code>: UMS (采用 Ping-Pong RAM，适用于高吞吐量的整包数据交互)</li>
+        <li><code>2</code>: CDC (采用纯 FIFO，适用于低延迟的 UART 流式透传)</li>
+        <li><code>3</code>: UAC (采用专用 Audio 缓存机制，适用于等时音频流)</li>
+    </ul>
+
+    <table>
+        <thead>
+            <tr>
+                <th>参数名称</th>
+                <th>当前配置值</th>
+                <th>功能描述</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>EP_OUT_MODE</code></td>
+                <td><code>'{ 1:3, 2:0, default:0 }</code></td>
+                <td><strong>OUT 端点模式映射表</strong>。<br>定义主机到设备的下行数据流业务。当前配置：<br>• <strong>EP1</strong>: 模式 3 (UAC 下行，服务于 Speaker 扬声器)<br>• <strong>EP2</strong>: 模式 0 (端点禁用)</td>
+            </tr>
+            <tr>
+                <td><code>EP_IN_MODE</code></td>
+                <td><code>'{ 1:0, 2:3, default:0 }</code></td>
+                <td><strong>IN 端点模式映射表</strong>。<br>定义设备到主机的上行数据流业务。当前配置：<br>• <strong>EP1</strong>: 模式 0 (端点禁用) <br>• <strong>EP2</strong>: 模式 3 (UAC 上行，服务于 Microphone)</td>
+            </tr>
+            <tr>
+                <td><code>EP_UAC_INTF</code></td>
+                <td><code>'{ 2:MIC_INTERFACE, default:0 }</code></td>
+                <td><strong>UAC 接口绑定映射表</strong>。<br>专用于 UAC 模式，将音频端点与具体的 USB 音频接口 (Interface) 编号绑定，以便正确解析主机下发的特定类请求。当前配置：<br>• <strong>EP2</strong> 绑定至 Interface 2 (MIC_INTERFACE)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>4.3 设备描述符与识别参数 (<code>usb_desc</code>)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>参数名称</th>
+                <th>默认取值</th>
+                <th>功能描述</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>VENDORID</code></td>
+                <td><code>16'h33AA</code></td>
+                <td>厂商识别码 (VID)</td>
+            </tr>
+            <tr>
+                <td><code>PRODUCTID</code></td>
+                <td><code>16'h1911</code></td>
+                <td>产品识别码 (PID)</td>
+            </tr>
+            <tr>
+                <td><code>VERSIONBCD</code></td>
+                <td><code>16'h0100</code></td>
+                <td>产品固件版本号 (BCD 格式，此处代表 V1.00)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="page-break-after: always;"></div>
+
+<h2>5. 功能测试 —— UAC 回环</h2>
+
+    <h3>5.1 驱动安装与环境配置</h3>
+    <ul>
+        <li><strong>音频测试分析软件</strong>：推荐使用 <strong>REW (Room EQ Wizard)</strong>。</li>
+        <li><strong>音频驱动</strong>：
+            <ul>
+                <li><strong>Mac 系统</strong>：免驱支持，直接使用 macOS 原生驱动即可。</li>
+                <li><strong>Windows 系统</strong>：受限于系统原生驱动限制，若需完整实现 20 通道传输，需安装 Thesycon 等第三方商业版 USB 音频驱动 ，并修改 usb_desc VID/PID 参数。</li>
+            </ul>
+        </li>
+    </ul>
+    <p style="margin-left: 25px; margin-bottom: 15px;">设备连接后，建议打开 macOS 系统的<strong>“音频 MIDI 设置” (Audio MIDI Setup)</strong>，确认该音频设备已被系统正确识别。后续针对设备采样率与位深的配置更改，也需在此面板中统一完成。</p>
+    
+    <div class="img-container">
+        <img src="./picture/MAC_MIPI.png" alt="Audio MIDI Setup" style="display: block; margin: 30px auto; width: 50%; height: auto; max-width: 100%;">
+    </div>
+
+    <h3>5.2 驱动与设备选择</h3>
+    <ol>
+        <li>打开 REW 软件，点击顶部菜单栏的 <strong>Preferences</strong>（偏好设置）。</li>
+        <li>进入 <strong>Soundcard</strong>（声卡）选项卡。</li>
+        <li>在 <strong>Drivers</strong> 下拉菜单中选择 <strong>Java</strong>。</li>
+        <li>在 <strong>Output device / Input device</strong> 选项中，选择本复合设备（通常显示为 <strong>USB Composite Device</strong> 或自定义名称）。</li>
+        <li>根据测试需求，在 REW 中选择对应的 <strong>Sample Rate</strong>。</li>
+        <li>展开下方 Input 和 Output 的通道列表，确认系统成功获取并映射了 20 个通道（<em>注：受限于 Mac 原生驱动的显示机制，Output 侧的 20 个通道可能无法在界面中完全展示，此为正常现象</em>）。</li>
+    </ol>
+
+    <div class="warning-box">
+        <strong>⚠️ 重要防坑提示：</strong> <br>
+        受 macOS 系统音频架构限制，<strong>直接在 REW 软件界面中下拉修改采样率是无效的</strong>（无法真正切换硬件底层的采样频率）。<br>
+        您<strong>必须</strong>前往系统的<strong>“音频 MIDI 设置” (Audio MIDI Setup)</strong> 中，手动更改本设备的格式（采样率）。在 MIDI 设置中修改完毕后，请确保 REW 中的 Sample Rate 选项与系统设置保持一致。
+    </div>
+
+    <div class="img-container">
+        <img src="./picture/MAC_preference.png" alt="REW Soundcard Preferences" style="display: block; margin: 30px auto; width: 50%; height: auto; max-width: 100%;">
+    </div>
+
+    <h3>5.3 配置信号发生器 (Output)</h3>
+    <ol>
+        <li>关闭设置界面，点击 REW 主界面顶部的 <strong>Generator</strong>（信号发生器）按钮。</li>
+        <li>在信号类型 (Tones) 选项中选择 <strong>Sine</strong>（正弦波）。</li>
+        <li>将测试频率 (Frequency) 设置为 <strong>1000 Hz</strong>。</li>
+        <li>在输出目标 (<strong>Output</strong>) 下拉菜单中，选择 <strong>L</strong> 通道（或对应测试通道）。</li>
+        <li>点击右下角绿色的 <strong>Play</strong>（播放）按钮，开始向 FPGA 持续发送测试音频数据流。</li>
+    </ol>
+
+    <div class="img-container">
+        <img src="./picture/MAC_generate.png" alt="REW Generator" style="display: block; margin: 30px auto; width: 40%; height: auto; max-width: 100%;">
+    </div>
+
+    <h3>5.4 波形回环观测 (Input)</h3>
+    <ol>
+        <li>点击主界面的 <strong>RTA</strong>（实时频谱分析）按钮，进入频谱观测窗口。</li>
+        <li>使用快捷键“ <code>Ctrl+Shift+A</code> ”自动优化调整 X 轴（频率）与 Y 轴（幅度）的展示范围。</li>
+        <li>点击右上角红色的 <strong>Record</strong>（记录/捕获）按钮，开始接收并分析 FPGA 回传的音频数据。正常回环状态下，频谱图中应准确在 1 kHz 处出现明显的单一信号主峰。</li>
+    </ol>
+
+    <div class="img-container">
+        <img src="./picture/MAC_RTA.png" alt="REW RTA Spectrum" style="display: block; margin: 30px auto; width: 60%; height: auto; max-width: 100%;">
+    </div>
+    
+    <div class="info-box">
+        <p style="margin-bottom: 5px;"><strong>测试通过标准：</strong></p>
+        <p style="margin-bottom: 0;"><strong>RTA</strong> 观测界面能够清晰、稳定地显示出主信号的尖峰且精确对准 1 kHz。信号传输过程中无断音、杂音或设备掉线现象，整体背景底噪保持在极低水平（严格处于 0 dB 之下）。</p>
+    </div>

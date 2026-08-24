@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>USB Audio Class Ultra-Bandwidth Device (20 Channels) System Architecture Description</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; }
+        @page {
+            size: A4;
+            margin: 15mm 15mm;
+            background-color: #ffffff;
+        }
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            color: #333333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            font-size: 11pt;
+        }
+        h1, h2, h3, h4 {
+            color: #1e293b;
+            page-break-after: avoid;
+        }
+        h1 {
+            font-size: 18pt;
+            text-align: center;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-size: 14pt;
+            border-bottom: 1px solid #cbd5e1;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+        h3 {
+            font-size: 12pt;
+            margin-top: 15px;
+        }
+        p {
+            margin-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            page-break-inside: avoid;
+            font-size: 10pt;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f5f9;
+            font-weight: bold;
+            color: #0f172a;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        code {
+            font-family: Consolas, "Courier New", monospace;
+            background-color: #f1f5f9;
+            padding: 2px 4px;
+            border-radius: 3px;
+            font-size: 10pt;
+            color: #b91c1c;
+        }
+        pre {
+            background-color: #f1f5f9;
+            padding: 10px;
+            border-left: 4px solid #94a3b8;
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 10pt;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            page-break-inside: avoid;
+        }
+        .header-meta {
+            text-align: center;
+            color: #64748b;
+            font-size: 10pt;
+            margin-bottom: 30px;
+        }
+        .warning-box {
+            border-left: 4px solid #ef4444;
+            background-color: #fef2f2;
+            padding: 12px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+            page-break-inside: avoid;
+        }
+        .info-box {
+            border-left: 4px solid #3b82f6;
+            background-color: #eff6ff;
+            padding: 12px;
+            margin: 15px 0;
+            border-radius: 0 4px 4px 0;
+            page-break-inside: avoid;
+        }
+        ul, ol {
+            margin-bottom: 10px;
+            padding-left: 25px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        .img-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .no-border-table td, .no-border-table th {
+            border: none;
+            background-color: transparent;
+            padding: 5px;
+            text-align: center;
+        }
+        .no-border-table tr:nth-child(even) {
+            background-color: transparent;
+        }
+        @media print {
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            @page {
+                size: A4;
+                margin: 15mm;
+            }
+            body {
+                zoom: 1; 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>USB Ultra-Bandwidth (20CH) Device System Architecture Description</h1>
+    
+    <div class="header-meta">
+        <strong>Document Version:</strong> V1.0 &nbsp;&nbsp;|&nbsp;&nbsp; 
+        <strong>Update Date:</strong> 2026-08-21 <br>
+        <strong>Project Description:</strong> FPGA-based 20-channel UAC ultra-bandwidth device project 
+    </div>
+
+    <h2>Revision History</h2>
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 10%;">Version</th>
+                <th style="width: 15%;">Date</th>
+                <th style="width: 60%;">Description</th>
+                <th style="width: 15%;">Author</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>V1.0</td>
+                <td>2026-08-21</td>
+                <td>Initial version, implemented UAC ultra-bandwidth audio loopback (supports 20 channels) function</td>
+                <td>zefeng</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>1. System Overview</h2>
+    <p>This project implements a USB 2.0 high-speed UAC audio device based on FPGA, integrating two core functional modules: <strong>UAC 2.0 ultra-bandwidth audio playback device</strong> and <strong>UAC 2.0 ultra-bandwidth audio receiving device</strong>.</p>
+    <p>This project needs to run on the <strong>DK_START_GW5A-LV25UG324_v2.0 development board</strong>.</p>
+    <p><strong>UAC 2.0 audio</strong> defaults to the Asynchronous Feedback synchronization mode. It should be specially noted that when some host drivers (such as the XMOS commercial version) are working, even if the device descriptor declares asynchronous feedback, they will forcibly send data in the form of Implicit Feedback. The low-level design of this project is perfectly compatible with and supports this forced implicit feedback scenario.</p>
+
+    <p><strong>In terms of audio specifications</strong>, the system has ultra-high bandwidth throughput capabilities, supporting up to 20 channels of concurrent transmission, fully compatible with 44.1 kHz ~ 192 kHz sample rates and 16 / 24 / 32-bit dynamic bit depths. The underlying physical interface can directly parse and output 32-bit parallel PCM audio data.</p>
+    <p>The system top-level module <code>Top</code> integrates Dynamic Clock Switching (DCS), the USB Physical Layer (SoftPHY), the USB Protocol Layer, and specific business subsystems, achieving data interoperability from the USB interface to the underlying audio loopback.</p>
+
+    <h2>2. External Hardware Interface Description</h2>
+    <p>The physical pin matrix exposed by the system top-level <code>Top</code> is as follows:</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Interface Category</th>
+                <th>Signal Pin Name</th>
+                <th>Direction</th>
+                <th>Functional Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2"><strong>System Control</strong></td>
+                <td><code>CLK_IN</code></td>
+                <td>Input</td>
+                <td>Basic system clock input</td>
+            </tr>
+            <tr>
+                <td><code>LED</code></td>
+                <td>Output</td>
+                <td>Reset completion indicator (stays on after system reset release)</td>
+            </tr>
+            <tr>
+                <td rowspan="4"><strong>USB Physical Layer</strong></td>
+                <td><code>usb_dxp_io</code> / <code>usb_dxn_io</code></td>
+                <td>Inout</td>
+                <td>USB DP/DN differential data bus</td>
+            </tr>
+            <tr>
+                <td><code>usb_rxdp_i</code> / <code>usb_rxdn_i</code></td>
+                <td>Input</td>
+                <td>USB differential receive input</td>
+            </tr>
+            <tr>
+                <td><code>usb_pullup_en_o</code></td>
+                <td>Output</td>
+                <td>USB D+ 1.5K pull-up resistor enable control</td>
+            </tr>
+            <tr>
+                <td><code>usb_term_dp_io</code> / <code>usb_term_dn_io</code></td>
+                <td>Inout</td>
+                <td>USB terminal impedance matching pins</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>3. Core Subsystem Breakdown</h2>
+    <p>The system is internally divided into the following five main subsystems by logical domains: data interaction between each module is carried out through FIFO-based pipeline transmission.</p>
+    
+    <div class="img-container">
+        <img src="./picture/functional_diagram.png" alt="Functional Diagram" style="display: block; margin: 30px auto; width: 90%; height: auto; max-width: 100%;">
+    </div>
+
+    <h3>3.1 Clock & Reset Management</h3>
+    <ul>
+        <li><strong><code>Gowin_PLL_gen24</code></strong>: Multiplies/divides the input main clock to generate a 24MHz system reference working clock.</li>
+        <li><strong><code>Gowin_PLL_usb</code></strong>: Core USB clock engine, providing a dedicated 60MHz PHY working clock (<code>PHY_CLKOUT</code>) and a 960MHz high-frequency sampling clock (<code>fclk_960M</code>) for the USB physical layer and controller.</li>
+        <li><strong><code>Gowin_PLL_iis</code> & <code>Gowin_DCS</code></strong>: Audio reference clock source. <code>iis_pll0</code> generates two reference audio clocks: 49.152MHz (corresponding to the 48kHz sample rate family) and 45.1584MHz (corresponding to the 44.1kHz sample rate family). The dynamic clock selection module <code>Gowin_DCS</code> is used to automatically and seamlessly switch the main audio clock <code>xmclk</code> based on the <code>sample_rate</code> sent by the host.</li>
+        <li><strong><code>Gowin_PLL_fclk</code></strong>: Double audio reference clock source. Provided for downstream conversion modules.</li>
+        <li><strong>Reset Control Logic</strong>: Combines the PLL lock signal (<code>pll_locked</code>), internal counter delay, and timing disconnect logic (<code>disconnect_timer</code>) during DFU mode switching to achieve safe asynchronous reset and synchronous release, ensuring bus re-enumeration and power-on steady state.</li>
+    </ul>
+
+    <div class="warning-box">
+        <strong>Attention!!</strong> The IIS_CLK_49152 and IIS_CLK_45158 clocks currently generated in the Gowin_PLL_iis module are for testing only. In official work/mass production designs, be sure to replace these two internally generated clocks with an external high-precision crystal oscillator to ensure audio quality.
+    </div>
+
+    <h3>3.2 USB Core Framework</h3>
+    <ul>
+        <li><strong><code>USB2_0_SoftPHY_Top</code> (USB Physical Layer)</strong>: Implements USB 2.0 PHY functionality within the FPGA logic, directly drives external physical pins, and provides a standard UTMI interface to the protocol layer.</li>
+        <li><strong><code>USB_Device_Controller_Top</code> (USB Core Controller)</strong>: Processes the underlying USB communication protocol, covering packet assembly and parsing, CRC verification, transaction processing, and endpoint data routing.</li>
+        <li><strong><code>usb_desc</code> (Device Descriptor ROM)</strong>: Stores the device's enumeration descriptor information (declaring VID: <code>0x33AA</code>, PID: <code>0x1911</code>), and supports dynamic switching of the configuration descriptor topology based on whether it is in DFU mode (<code>i_dfu_mode</code>). (DFU mode is not supported in this project)</li>
+        <li><strong><code>usb_ep_top</code> (Endpoint Manager)</strong>: Implements USB endpoint data routing. This project is configured as follows:
+            <ul>
+                <li><strong>EP0</strong>: Default control endpoint;</li>
+                <li><strong>EP1 (OUT)</strong>: UAC audio downlink Speaker endpoint (uses dedicated Audio buffer);</li>
+                <li><strong>EP1 (IN) / EP81</strong>: Speaker asynchronous feedback endpoint;</li>
+                <li><strong>EP2 (IN)</strong>: UAC audio uplink Microphone endpoint (uses dedicated Audio buffer).</li>
+            </ul>
+        </li>
+        <li><strong><code>USB_EP0_ctrl</code> (USB Specific Class Request Controller)</strong>: Parses EP0 Setup packets, intercepts and processes UAC specific class requests (sample rate setting, mute, volume adjustment).</li>
+    </ul>
+
+    <div class="info-box">
+        <strong>Technical Support:</strong> For specific protocol timing diagrams concerning low-level timing and interfaces, please refer to the "Gowin USB 2.0 SoftPHY IP User Guide" and the "Gowin USB 2.0 Device Controller IP User Guide".
+    </div>
+
+    <h3>3.3 UAC Hi-Fi Audio Subsystem</h3>
+    <p>This subsystem is responsible for implementing USB audio functions, completing data conversion and transmission between the USB interface and the 32-bit PCM parallel audio signal.</p>
+    <ul>
+        <li><strong><code>IIS_CLK_GEN</code> (IIS Clock Generator)</strong>: Dynamically generates <code>dac_bclk</code> and <code>dac_lrclk</code> based on the current sample rate and data bit depth.</li>
+        <li><strong><code>audio_tx_usb2pcm</code> (Speaker 32-bit parallel PCM data conversion)</strong>: Implements the recombination and conversion of the USB 8-bit parallel data stream into 32-bit parallel PCM data.</li>
+        <li><strong><code>speaker_feedback</code> (Asynchronous Feedback Module)</strong>: Dynamically calculates the 16.16 format feedback coefficient by measuring the number of cycles of the local audio clock (<code>xmclk</code>) relative to the USB start of frame signal (<code>usb_sof</code>). It transmits this back to the host via EP81 to ensure the host's packet sending rate perfectly matches the local consumption rate.</li>
+        <li><strong><code>audio_rx_pcm2usb</code> (Microphone 32-bit parallel PCM data conversion)</strong>: Implements the recombination and conversion of the 32-bit parallel PCM data stream into USB 8-bit parallel data.</li>
+    </ul>
+
+    <h2>4. Parameter Description and Configuration Guide</h2>
+    <p>This project adopts a highly parameterized design. Users can quickly tailor system functions and storage capacity by modifying the <code>parameter</code> of each subsystem's top-level module or internal constants:</p>
+
+    <h3>4.1 Global Operation Mode Macro Definitions (<code>audio_define.vh</code>)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Macro Definition Parameter</th>
+                <th>Functional Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>CHANNEL_NUM</code></td>
+                <td>This parameter defines the number of channels supported by the UAC loopback device; the current version is fixed at 20.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>4.2 Endpoint and Interface Mapping Parameters (<code>usb_ep_top</code>)</h3>
+    <p>This module is responsible for coordinating the underlying hardware resources and data link routing for all endpoints. The system employs a flexible parameterized mapping mechanism; by independently configuring the following mapping tables, specific business scenarios and optimal buffer architectures can be dynamically assigned to different Endpoint Numbers.</p>
+    
+    <p><strong>Mode Definition Description:</strong></p>
+    <ul>
+        <li><code>0</code>: DISABLE (Endpoint disabled)</li>
+        <li><code>1</code>: UMS (Uses Ping-Pong RAM, suitable for high-throughput full-packet data interaction)</li>
+        <li><code>2</code>: CDC (Uses pure FIFO, suitable for low-latency UART stream passthrough)</li>
+        <li><code>3</code>: UAC (Uses dedicated Audio buffer mechanism, suitable for isochronous audio streams)</li>
+    </ul>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Parameter Name</th>
+                <th>Current Configuration Value</th>
+                <th>Functional Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>EP_OUT_MODE</code></td>
+                <td><code>'{ 1:3, 2:0, default:0 }</code></td>
+                <td><strong>OUT Endpoint Mode Mapping Table</strong>.<br>Defines the downlink data stream business from host to device. Current configuration:<br>• <strong>EP1</strong>: Mode 3 (UAC downlink, serves Speaker)<br>• <strong>EP2</strong>: Mode 0 (Endpoint disabled)</td>
+            </tr>
+            <tr>
+                <td><code>EP_IN_MODE</code></td>
+                <td><code>'{ 1:0, 2:3, default:0 }</code></td>
+                <td><strong>IN Endpoint Mode Mapping Table</strong>.<br>Defines the uplink data stream business from device to host. Current configuration:<br>• <strong>EP1</strong>: Mode 0 (Endpoint disabled) <br>• <strong>EP2</strong>: Mode 3 (UAC uplink, serves Microphone)</td>
+            </tr>
+            <tr>
+                <td><code>EP_UAC_INTF</code></td>
+                <td><code>'{ 2:MIC_INTERFACE, default:0 }</code></td>
+                <td><strong>UAC Interface Binding Mapping Table</strong>.<br>Dedicated to UAC mode, binds the audio endpoint to a specific USB audio interface number to correctly parse host-issued specific class requests. Current configuration:<br>• <strong>EP2</strong> bound to Interface 2 (MIC_INTERFACE)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>4.3 Device Descriptor and Identification Parameters (<code>usb_desc</code>)</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Parameter Name</th>
+                <th>Default Value</th>
+                <th>Functional Description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>VENDORID</code></td>
+                <td><code>16'h33AA</code></td>
+                <td>Vendor ID (VID)</td>
+            </tr>
+            <tr>
+                <td><code>PRODUCTID</code></td>
+                <td><code>16'h1911</code></td>
+                <td>Product ID (PID)</td>
+            </tr>
+            <tr>
+                <td><code>VERSIONBCD</code></td>
+                <td><code>16'h0100</code></td>
+                <td>Product firmware version number (BCD format, representing V1.00 here)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="page-break-after: always;"></div>
+
+<h2>5. Functional Testing —— UAC Loopback</h2>
+
+    <h3>5.1 Driver Installation and Environment Configuration</h3>
+    <ul>
+        <li><strong>Audio Testing and Analysis Software</strong>: <strong>REW (Room EQ Wizard)</strong> is recommended.</li>
+        <li><strong>Audio Drivers</strong>:
+            <ul>
+                <li><strong>Mac System</strong>: Driver-free support, simply use macOS native drivers directly.</li>
+                <li><strong>Windows System</strong>: Limited by system native drivers, if full 20-channel transmission is required, a third-party commercial USB audio driver such as Thesycon must be installed, and the usb_desc VID/PID parameters modified.</li>
+            </ul>
+        </li>
+    </ul>
+    <p style="margin-left: 25px; margin-bottom: 15px;">After connecting the device, it is recommended to open the macOS system's <strong>"Audio MIDI Setup"</strong> to confirm the audio device has been correctly recognized by the system. Subsequent configuration changes regarding device sample rate and bit depth must also be uniformly completed in this panel.</p>
+    
+    <div class="img-container">
+        <img src="./picture/MAC_MIPI.png" alt="Audio MIDI Setup" style="display: block; margin: 30px auto; width: 50%; height: auto; max-width: 100%;">
+    </div>
+
+    <h3>5.2 Driver and Device Selection</h3>
+    <ol>
+        <li>Open REW software, click <strong>Preferences</strong> in the top menu bar.</li>
+        <li>Enter the <strong>Soundcard</strong> tab.</li>
+        <li>Select <strong>Java</strong> in the <strong>Drivers</strong> drop-down menu.</li>
+        <li>In the <strong>Output device / Input device</strong> options, select this composite device (usually displayed as <strong>USB Composite Device</strong> or a custom name).</li>
+        <li>Based on testing needs, select the corresponding <strong>Sample Rate</strong> in REW.</li>
+        <li>Expand the Input and Output channel lists below to confirm the system successfully acquired and mapped the 20 channels (<em>Note: Limited by the display mechanism of Mac native drivers, the 20 channels on the Output side may not be fully displayed in the interface, which is normal</em>).</li>
+    </ol>
+
+    <div class="warning-box">
+        <strong>⚠️ Important Pitfall Avoidance Tip:</strong> <br>
+        Restricted by the macOS system audio architecture, <strong>directly modifying the sample rate via the drop-down in the REW software interface is invalid</strong> (it cannot truly switch the underlying hardware sample frequency).<br>
+        You <strong>must</strong> go to the system's <strong>"Audio MIDI Setup"</strong> to manually change the format (sample rate) of this device. After modification is complete in the MIDI settings, ensure the Sample Rate option in REW is consistent with the system settings.
+    </div>
+
+    <div class="img-container">
+        <img src="./picture/MAC_preference.png" alt="REW Soundcard Preferences" style="display: block; margin: 30px auto; width: 50%; height: auto; max-width: 100%;">
+    </div>
+
+    <h3>5.3 Configure Signal Generator (Output)</h3>
+    <ol>
+        <li>Close the settings interface and click the <strong>Generator</strong> button at the top of the REW main interface.</li>
+        <li>Select <strong>Sine</strong> in the signal type (Tones) options.</li>
+        <li>Set the test frequency (Frequency) to <strong>1000 Hz</strong>.</li>
+        <li>In the <strong>Output</strong> drop-down menu, select the <strong>L</strong> channel (or corresponding test channel).</li>
+        <li>Click the green <strong>Play</strong> button in the lower right corner to start continuously sending test audio data streams to the FPGA.</li>
+    </ol>
+
+    <div class="img-container">
+        <img src="./picture/MAC_generate.png" alt="REW Generator" style="display: block; margin: 30px auto; width: 40%; height: auto; max-width: 100%;">
+    </div>
+
+    <h3>5.4 Waveform Loopback Observation (Input)</h3>
+    <ol>
+        <li>Click the <strong>RTA</strong> (Real-Time Analyzer) button on the main interface to enter the spectrum observation window.</li>
+        <li>Use the shortcut " <code>Ctrl+Shift+A</code> " to automatically optimize and adjust the display range of the X-axis (frequency) and Y-axis (amplitude).</li>
+        <li>Click the red <strong>Record</strong> button in the upper right corner to start receiving and analyzing the audio data sent back by the FPGA. Under normal loopback status, a clear single-signal main peak should accurately appear at 1 kHz in the spectrum diagram.</li>
+    </ol>
+
+    <div class="img-container">
+        <img src="./picture/MAC_RTA.png" alt="REW RTA Spectrum" style="display: block; margin: 30px auto; width: 60%; height: auto; max-width: 100%;">
+    </div>
+    
+    <div class="info-box">
+        <p style="margin-bottom: 5px;"><strong>Test Passing Criteria:</strong></p>
+        <p style="margin-bottom: 0;">The <strong>RTA</strong> observation interface can clearly and stably display the peak of the main signal, accurately aligned at 1 kHz. During signal transmission, there is no sound interruption, noise, or device disconnection, and the overall background noise remains at an extremely low level (strictly below 0 dB).</p>
+    </div>
+</body>
+</html>

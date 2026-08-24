@@ -1,0 +1,188 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\audio_define.vh'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\audio_pkg.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\dfu_pkg.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_dcs\gowin_dcs.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_fclk\gowin_pll_fclk.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_fclk\gowin_pll_fclk_mod.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_gen24\gowin_pll_gen24.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_gen24\gowin_pll_gen24_mod.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_iis\gowin_pll_iis.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_iis\gowin_pll_iis_mod.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_usb\gowin_pll_usb.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_usb\gowin_pll_usb_mod.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\pll_init.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb2_0_softphy\usb2_0_softphy.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb_device_controller\usb_device_controller.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv'
+Analyzing included file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\audio_define.vh'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":3)
+Back to file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":3)
+Undeclared symbol 'lock_o', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":135)
+Undeclared symbol 'usb_busreset', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":225)
+Undeclared symbol 'usb_highspeed', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":226)
+Undeclared symbol 'usb_suspend', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":227)
+Undeclared symbol 'usb_online', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":228)
+Undeclared symbol 'usb_txval', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":230)
+Undeclared symbol 'usb_txpktfin', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":236)
+Undeclared symbol 'usb_sof', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":244)
+Undeclared symbol 'PHY_RESET', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":286)
+Undeclared symbol 'dfu_mode', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":337)
+WARN  (EX2830) : Data object 'endpt0_send' is already declared("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":372)
+Previous declaration of 'endpt0_send' is from here("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":87)
+WARN  (EX3671) : Second declaration of 'endpt0_send' is ignored("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":372)
+WARN  (EX2830) : Data object 'endpt0_dat' is already declared("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":373)
+Previous declaration of 'endpt0_dat' is from here("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":88)
+WARN  (EX3671) : Second declaration of 'endpt0_dat' is ignored("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":373)
+WARN  (EX3638) : 'dfu_mode' is already implicitly declared on line 337("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":385)
+Undeclared symbol 'dac_lrclk', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":540)
+Undeclared symbol 'dac_bclk', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":541)
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv'
+Undeclared symbol 'O_SAMPLE_RATE', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":564)
+Undeclared symbol 'O_TX_DATA_BITS', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":565)
+Undeclared symbol 'O_RX_DATA_BITS', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":566)
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\spi_flash_controller\spi_flash_controller.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\spi_flash_controller\spi_phy.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\IIS_CLK_GEN.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\async_fifo.v'
+Undeclared symbol 'arempty_val', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\async_fifo.v":115)
+Undeclared symbol 'awfull_val', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\async_fifo.v":156)
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_rx_iis2pcm.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_rx_pcm2usb.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_tx_pcm2iis.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_tx_usb2pcm.sv'
+WARN  (EX3801) : Parameter 'FIFO_ASIZE' becomes localparam in 'audio_tx_usb2pcm' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_tx_usb2pcm.sv":46)
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\speaker_feedback.sv'
+WARN  (EX2830) : Data object 'ff_cnt' is already declared("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\speaker_feedback.sv":175)
+Previous declaration of 'ff_cnt' is from here("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\speaker_feedback.sv":45)
+WARN  (EX3671) : Second declaration of 'ff_cnt' is ignored("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\speaker_feedback.sv":175)
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_audio_descriptor.sv'
+Analyzing included file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_audio_descriptor.sv":50)
+Back to file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_audio_descriptor.sv'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_audio_descriptor.sv":50)
+WARN  (EX3801) : Parameter 'VENDORSTR' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":9)
+WARN  (EX3801) : Parameter 'VENDORSTR_LEN' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":10)
+WARN  (EX3801) : Parameter 'PRODUCTSTR' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":12)
+WARN  (EX3801) : Parameter 'PRODUCTSTR_LEN' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":13)
+WARN  (EX3801) : Parameter 'SERIALSTR' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":15)
+WARN  (EX3801) : Parameter 'SERIALSTR_LEN' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":16)
+WARN  (EX3801) : Parameter 'STR4' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":19)
+WARN  (EX3801) : Parameter 'STR4_LEN' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":20)
+WARN  (EX3801) : Parameter 'STR5' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":21)
+WARN  (EX3801) : Parameter 'STR5_LEN' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":22)
+WARN  (EX3801) : Parameter 'STR6' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":23)
+WARN  (EX3801) : Parameter 'STR6_LEN' becomes localparam in 'usb_desc' with formal parameter declaration list("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":24)
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\clk_cross_fifo.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_rx_pkt_fifo.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_tx_pkt_fifo.v'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_in_buf.sv'
+Undeclared symbol 'c_fifo_empty', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_in_buf.sv":59)
+Undeclared symbol 'pkt_fifo_rd_pktfin', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_in_buf.sv":90)
+Undeclared symbol 'pkt_fifo_rd_act', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_in_buf.sv":91)
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_out_buf.sv'
+Undeclared symbol 'pkt_fifo_empty', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_out_buf.sv":75)
+Undeclared symbol 'c_fifo_empty', assumed default net type 'wire'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_cdc_out_buf.sv":121)
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ep_top.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ram_in_mem.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ram_out_mem.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_in_buf.sv'
+Analyzing Verilog file 'E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_out_buf.sv'
+WARN  (EX2582) : Parameter 'VENDORSTR' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":9)
+WARN  (EX2582) : Parameter 'VENDORSTR_LEN' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":10)
+WARN  (EX2582) : Parameter 'PRODUCTSTR' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":12)
+WARN  (EX2582) : Parameter 'PRODUCTSTR_LEN' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":13)
+WARN  (EX2582) : Parameter 'SERIALSTR' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":15)
+WARN  (EX2582) : Parameter 'SERIALSTR_LEN' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":16)
+WARN  (EX2582) : Parameter 'STR4' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":19)
+WARN  (EX2582) : Parameter 'STR4_LEN' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":20)
+WARN  (EX2582) : Parameter 'STR5' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":21)
+WARN  (EX2582) : Parameter 'STR5_LEN' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":22)
+WARN  (EX2582) : Parameter 'STR6' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":23)
+WARN  (EX2582) : Parameter 'STR6_LEN' declared inside compilation unit '$unit_src_include_audio_define_vh' shall be treated as localparam("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_desc_params.vh":24)
+WARN  (EX3073) : Port 'usb_txdat_len_o' remains unconnected for this instance("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":423)
+Compiling module 'Top'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":7)
+Compiling module 'Gowin_PLL_gen24'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_gen24\gowin_pll_gen24.v":1)
+Compiling module 'Gowin_PLL_gen24_MOD'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_gen24\gowin_pll_gen24_mod.v":11)
+Compiling module 'PLL_INIT'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\pll_init.v":4)
+Compiling module 'Gowin_PLL_usb'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_usb\gowin_pll_usb.v":1)
+Compiling module 'Gowin_PLL_usb_MOD'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_usb\gowin_pll_usb_mod.v":11)
+Compiling module 'PLL_INIT(CLK_PERIOD=42,MULTI_FAC=40)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\pll_init.v":4)
+Compiling module 'Gowin_PLL_iis'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_iis\gowin_pll_iis.v":1)
+Compiling module 'Gowin_PLL_iis_MOD'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_iis\gowin_pll_iis_mod.v":11)
+Compiling module 'PLL_INIT(CLK_PERIOD=42,MULTI_FAC=32)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\pll_init.v":4)
+Compiling module 'Gowin_DCS'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_dcs\gowin_dcs.v":11)
+Compiling module 'Gowin_PLL_fclk'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_fclk\gowin_pll_fclk.v":1)
+Compiling module 'Gowin_PLL_fclk_MOD'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\gowin_pll_fclk\gowin_pll_fclk_mod.v":11)
+Compiling module 'PLL_INIT(CLK_PERIOD=42,MULTI_FAC=16)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\pll_init.v":4)
+Compiling module 'USB_Device_Controller_Top'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb_device_controller\usb_device_controller.v":7021)
+Compiling module '**'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb_device_controller\usb_device_controller.v":7020)
+Compiling module 'USB2_0_SoftPHY_Top'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb2_0_softphy\usb2_0_softphy.v":4939)
+Compiling module '**'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\ip\usb2_0_softphy\usb2_0_softphy.v":4938)
+Compiling module 'usb_desc(VENDORID=16'h33AA,PRODUCTID=16'h1911)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_audio_descriptor.sv":5)
+Extracting RAM for identifier 'descrom'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_des\usb_audio_descriptor.sv":55)
+Compiling module 'USB_EP0_ctrl(CLOCK_SOURCE_ID=8'b00000101,FEATURE_UNIT_ID=8'b00000011)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":6)
+Extracting RAM for identifier 'dfu_ram'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":355)
+WARN  (EX3791) : Expression size 9 truncated to fit in target size 8("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":186)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 8("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":361)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 1("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":564)
+WARN  (EX3791) : Expression size 8 truncated to fit in target size 1("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":565)
+WARN  (EX3791) : Expression size 8 truncated to fit in target size 1("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\USB_EP0_ctrl.sv":566)
+Compiling module 'usb_ep_top(EP_IN_MODE='{0,0,0,0,0,0,0,0,0,0,0,0,0,3,0},EP_OUT_MODE='{0,0,0,0,0,0,0,0,0,0,0,0,0,0,3},EP_UAC_INTF='{0,0,0,0,0,0,0,0,0,0,0,0,0,2,0},ep_mem_out=ep_mem_out_if_ep,ep_mem_in=ep_mem_in_if_ep,ep_fifo_out=ep_fifo_out_if_ep,ep_fifo_in=ep_fifo_in_if_ep)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ep_top.sv":4)
+Compiling module 'usb_uac_out_buf(P_AFULL=32'sb00000000000000000000010000000000,P_ASIZE=32'sb00000000000000000000000000001100)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_out_buf.sv":3)
+Compiling module 'sync_rx_pkt_fifo(ASIZE=32'sb00000000000000000000000000001100)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_rx_pkt_fifo.v":24)
+Extracting RAM for identifier 'RAM'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_rx_pkt_fifo.v":48)
+Compiling module 'clk_cross_fifo'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\clk_cross_fifo.sv":3)
+Extracting RAM for identifier 'mem'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\clk_cross_fifo.sv":49)
+Compiling module 'usb_uac_in_buf(P_INTERFACE=32'sb00000000000000000000000000000010,P_ENDPOINT=2,P_ASIZE=32'sb00000000000000000000000000001100,P_CH_NUM=20)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_in_buf.sv":3)
+Compiling module 'sync_tx_pkt_fifo(ASIZE=32'sb00000000000000000000000000001100)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_tx_pkt_fifo.v":24)
+Extracting RAM for identifier 'RAM'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\sync_tx_pkt_fifo.v":48)
+WARN  (EX3670) : Actual bit length 14 differs from formal bit length 13 for port 'wrnum'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_in_buf.sv":146)
+WARN  (EX3791) : Expression size 26 truncated to fit in target size 12("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_in_buf.sv":212)
+WARN  (EX3791) : Expression size 17 truncated to fit in target size 12("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_in_buf.sv":215)
+WARN  (EX1998) : Net 'ep_usb_txpid[15][3]' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_ep_top.sv":67)
+Compiling module 'IIS_CLK_GEN'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\IIS_CLK_GEN.sv":4)
+Compiling module 'iis_gen'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\IIS_CLK_GEN.sv":73)
+Compiling module 'audio_tx_usb2pcm(CH_NUM=20)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_tx_usb2pcm.sv":8)
+Compiling module 'async_fifo(DSIZE=640,ASIZE=10,AEMPT=10,AFULL=64)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\async_fifo.v":16)
+Extracting RAM for identifier 'mem'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\async_fifo.v":47)
+Compiling module 'speaker_feedback(AUDIO_SPEAKER_ENDPOINT=4'b0001)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\speaker_feedback.sv":4)
+Compiling module 'audio_rx_pcm2usb(CH_NUM=20)'("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\uac\audio_rx_pcm2usb.sv":5)
+WARN  (EX1998) : Net 'dfu_mode' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":337)
+WARN  (EX1998) : Net 'ep_mem_out_bus[15].transfer_out_mem_rd_addr[9]' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":10)
+WARN  (EX1998) : Net 'ep_mem_out_bus[15].transfer_out_mem_clr' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":11)
+WARN  (EX1998) : Net 'ep_mem_in_bus[15].transfer_in_mem_wr' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":20)
+WARN  (EX1998) : Net 'ep_mem_in_bus[15].transfer_in_mem_wr_addr[15]' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":21)
+WARN  (EX1998) : Net 'ep_mem_in_bus[15].transfer_in_mem_wr_data[7]' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":22)
+WARN  (EX1998) : Net 'ep_mem_in_bus[15].transfer_in_mem_commit' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":23)
+WARN  (EX1998) : Net 'ep_mem_in_bus[15].transfer_in_mem_commit_len[15]' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":24)
+WARN  (EX1998) : Net 'ep_out_bus[15].i_rx_clk' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":42)
+WARN  (EX1998) : Net 'ep_out_bus[15].i_rx_rdy' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":43)
+WARN  (EX1998) : Net 'ep_in_bus[15].i_tx_clk' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":53)
+WARN  (EX1998) : Net 'ep_in_bus[15].i_tx_audio_cfg.freq[3]' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":55)
+WARN  (EX1998) : Net 'ep_in_bus[15].i_tx_dval' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":60)
+WARN  (EX1998) : Net 'ep_in_bus[15].i_tx_data[7]' does not have a driver("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\include\interface_usb.sv":61)
+WARN  (EX2565) : Input 'i_interface_update' on this instance is undriven. Assigning to 0, simulation mismatch possible. Please assign the input or remove the declaration("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\TOP.sv":494)
+NOTE  (EX0101) : Current top module is "Top"
+WARN  (EX0211) : The output port "o_usb_txalfull" of module "usb_uac_in_buf(P_INTERFACE=32'sb00000000000000000000000000000010,P_ENDPOINT=2,P_ASIZE=32'sb00000000000000000000000000001100,P_CH_NUM=20)" has no driver, assigning undriven bits to Z, simulation mismatch possible("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_in_buf.sv":25)
+WARN  (EX0211) : The output port "o_usb_txalempty" of module "usb_uac_in_buf(P_INTERFACE=32'sb00000000000000000000000000000010,P_ENDPOINT=2,P_ASIZE=32'sb00000000000000000000000000001100,P_CH_NUM=20)" has no driver, assigning undriven bits to Z, simulation mismatch possible("E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\src\rtl\usb_endpoint\usb_uac_in_buf.sv":26)
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\gwsynthesis\gowin_usb_refdesign.vg" completed
+WARN  (CK3000) : The clock "Gowin_DCS_inst/xmclk"'s frequency does not match iis_pll1/u_pll/PLLA_inst's param "FCLKIN = "49.152""
+[100%] Generate report file "E:\example2026\6.git\Gowin-USB-2.0-Audio-20CH\prj\GW5A25_UAC_20CN_V1.0\impl\gwsynthesis\gowin_usb_refdesign_syn.rpt.html" completed
+GowinSynthesis finish

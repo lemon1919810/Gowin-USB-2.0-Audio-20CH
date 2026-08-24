@@ -1,0 +1,324 @@
+[
+    {
+        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+        "InstLine": 7,
+        "InstName": "Top",
+        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+        "ModuleLine": 7,
+        "ModuleName": "Top",
+        "SubInsts": [
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 134,
+                "InstName": "pll0",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_gen24/gowin_pll_gen24.v",
+                "ModuleLine": 1,
+                "ModuleName": "Gowin_PLL_gen24",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_gen24/gowin_pll_gen24.v",
+                        "InstLine": 22,
+                        "InstName": "u_pll",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_gen24/gowin_pll_gen24_mod.v",
+                        "ModuleLine": 11,
+                        "ModuleName": "Gowin_PLL_gen24_MOD"
+                    },
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_gen24/gowin_pll_gen24.v",
+                        "InstLine": 35,
+                        "InstName": "u_pll_init",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/pll_init.v",
+                        "ModuleLine": 4,
+                        "ModuleName": "PLL_INIT"
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 140,
+                "InstName": "pll1",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_usb/gowin_pll_usb.v",
+                "ModuleLine": 1,
+                "ModuleName": "Gowin_PLL_usb",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_usb/gowin_pll_usb.v",
+                        "InstLine": 24,
+                        "InstName": "u_pll",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_usb/gowin_pll_usb_mod.v",
+                        "ModuleLine": 11,
+                        "ModuleName": "Gowin_PLL_usb_MOD"
+                    },
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_usb/gowin_pll_usb.v",
+                        "InstLine": 38,
+                        "InstName": "u_pll_init",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/pll_init.v",
+                        "ModuleLine": 4,
+                        "ModuleName": "PLL_INIT"
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 154,
+                "InstName": "iis_pll0",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_iis/gowin_pll_iis.v",
+                "ModuleLine": 1,
+                "ModuleName": "Gowin_PLL_iis",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_iis/gowin_pll_iis.v",
+                        "InstLine": 24,
+                        "InstName": "u_pll",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_iis/gowin_pll_iis_mod.v",
+                        "ModuleLine": 11,
+                        "ModuleName": "Gowin_PLL_iis_MOD"
+                    },
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_iis/gowin_pll_iis.v",
+                        "InstLine": 38,
+                        "InstName": "u_pll_init",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/pll_init.v",
+                        "ModuleLine": 4,
+                        "ModuleName": "PLL_INIT"
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 184,
+                "InstName": "Gowin_DCS_inst",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_dcs/gowin_dcs.v",
+                "ModuleLine": 11,
+                "ModuleName": "Gowin_DCS"
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 193,
+                "InstName": "iis_pll1",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_fclk/gowin_pll_fclk.v",
+                "ModuleLine": 1,
+                "ModuleName": "Gowin_PLL_fclk",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_fclk/gowin_pll_fclk.v",
+                        "InstLine": 21,
+                        "InstName": "u_pll",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_fclk/gowin_pll_fclk_mod.v",
+                        "ModuleLine": 11,
+                        "ModuleName": "Gowin_PLL_fclk_MOD"
+                    },
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/gowin_pll_fclk/gowin_pll_fclk.v",
+                        "InstLine": 34,
+                        "InstName": "u_pll_init",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/pll_init.v",
+                        "ModuleLine": 4,
+                        "ModuleName": "PLL_INIT"
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 222,
+                "InstName": "u_usb_device_controller_top",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/usb_device_controller/usb_device_controller.v",
+                "ModuleLine": 7021,
+                "ModuleName": "USB_Device_Controller_Top",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/usb_device_controller/usb_device_controller.v",
+                        "InstLine": 7152,
+                        "InstName": "u_usb_device_controller",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/usb_device_controller/usb_device_controller.v",
+                        "ModuleLine": 11,
+                        "ModuleName": "~usb_device_controller.USB_Device_Controller_Top"
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 290,
+                "InstName": "u_USB_SoftPHY_Top",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/usb2_0_softphy/usb2_0_softphy.v",
+                "ModuleLine": 4939,
+                "ModuleName": "USB2_0_SoftPHY_Top",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/usb2_0_softphy/usb2_0_softphy.v",
+                        "InstLine": 5012,
+                        "InstName": "usb2_0_softphy",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/ip/usb2_0_softphy/usb2_0_softphy.v",
+                        "ModuleLine": 11,
+                        "ModuleName": "~usb2_0_softphy.USB2_0_SoftPHY_Top"
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 333,
+                "InstName": "u_usb_desc",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_des/usb_audio_descriptor.sv",
+                "ModuleLine": 5,
+                "ModuleName": "usb_desc"
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 391,
+                "InstName": "uac_ctrl_inst",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/USB_EP0_ctrl.sv",
+                "ModuleLine": 6,
+                "ModuleName": "USB_EP0_ctrl"
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 466,
+                "InstName": "u_usb_ep_top",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/usb_ep_top.sv",
+                "ModuleLine": 4,
+                "ModuleName": "usb_ep_top",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/usb_ep_top.sv",
+                        "InstLine": 144,
+                        "InstName": "gen_ep_logic[1].gen_uac_out.u_uac_out_buf",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/usb_uac_out_buf.sv",
+                        "ModuleLine": 3,
+                        "ModuleName": "usb_uac_out_buf",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/usb_uac_out_buf.sv",
+                                "InstLine": 60,
+                                "InstName": "sync_rx_pkt_fifo",
+                                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/sync_rx_pkt_fifo.v",
+                                "ModuleLine": 24,
+                                "ModuleName": "sync_rx_pkt_fifo"
+                            },
+                            {
+                                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/usb_uac_out_buf.sv",
+                                "InstLine": 111,
+                                "InstName": "clk_cross_fifo",
+                                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/clk_cross_fifo.sv",
+                                "ModuleLine": 3,
+                                "ModuleName": "clk_cross_fifo"
+                            }
+                        ]
+                    },
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/usb_ep_top.sv",
+                        "InstLine": 248,
+                        "InstName": "gen_ep_logic[2].gen_uac_in.u_uac_in_buf",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/usb_uac_in_buf.sv",
+                        "ModuleLine": 3,
+                        "ModuleName": "usb_uac_in_buf",
+                        "SubInsts": [
+                            {
+                                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/usb_uac_in_buf.sv",
+                                "InstLine": 70,
+                                "InstName": "clk_cross_fifo",
+                                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/clk_cross_fifo.sv",
+                                "ModuleLine": 3,
+                                "ModuleName": "clk_cross_fifo"
+                            },
+                            {
+                                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/usb_uac_in_buf.sv",
+                                "InstLine": 136,
+                                "InstName": "sync_tx_pkt_fifo",
+                                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/usb_endpoint/sync_tx_pkt_fifo.v",
+                                "ModuleLine": 24,
+                                "ModuleName": "sync_tx_pkt_fifo"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 533,
+                "InstName": "speaker_CLK_GEN_inst",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/IIS_CLK_GEN.sv",
+                "ModuleLine": 4,
+                "ModuleName": "IIS_CLK_GEN",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/IIS_CLK_GEN.sv",
+                        "InstLine": 56,
+                        "InstName": "iis_gen_inst",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/IIS_CLK_GEN.sv",
+                        "ModuleLine": 73,
+                        "ModuleName": "iis_gen"
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 564,
+                "InstName": "usb2pcm_inst1",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/audio_tx_usb2pcm.sv",
+                "ModuleLine": 8,
+                "ModuleName": "audio_tx_usb2pcm",
+                "SubInsts": [
+                    {
+                        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/audio_tx_usb2pcm.sv",
+                        "InstLine": 169,
+                        "InstName": "fifo_main",
+                        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/async_fifo.v",
+                        "ModuleLine": 16,
+                        "ModuleName": "async_fifo"
+                    }
+                ]
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 599,
+                "InstName": "speaker_feedback_inst1",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/speaker_feedback.sv",
+                "ModuleLine": 4,
+                "ModuleName": "speaker_feedback"
+            },
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/TOP.sv",
+                "InstLine": 623,
+                "InstName": "audio_rx_pcm2usb_inst",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/audio_rx_pcm2usb.sv",
+                "ModuleLine": 5,
+                "ModuleName": "audio_rx_pcm2usb"
+            }
+        ]
+    },
+    {
+        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/spi_flash_controller/spi_flash_controller.sv",
+        "InstLine": 9,
+        "InstName": "spi_flash_controller",
+        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/spi_flash_controller/spi_flash_controller.sv",
+        "ModuleLine": 9,
+        "ModuleName": "spi_flash_controller",
+        "SubInsts": [
+            {
+                "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/spi_flash_controller/spi_flash_controller.sv",
+                "InstLine": 51,
+                "InstName": "u_spi_phy",
+                "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/spi_flash_controller/spi_phy.sv",
+                "ModuleLine": 3,
+                "ModuleName": "spi_phy"
+            }
+        ]
+    },
+    {
+        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/audio_rx_iis2pcm.sv",
+        "InstLine": 6,
+        "InstName": "audio_rx_iis2pcm",
+        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/audio_rx_iis2pcm.sv",
+        "ModuleLine": 6,
+        "ModuleName": "audio_rx_iis2pcm"
+    },
+    {
+        "InstFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/audio_tx_pcm2iis.sv",
+        "InstLine": 6,
+        "InstName": "audio_tx_pcm2iis",
+        "ModuleFile": "E:/example2026/6.git/Gowin-USB-2.0-Audio-20CH/prj/GW5A25_UAC_20CN_V1.0/src/rtl/uac/audio_tx_pcm2iis.sv",
+        "ModuleLine": 6,
+        "ModuleName": "audio_tx_pcm2iis"
+    }
+]
